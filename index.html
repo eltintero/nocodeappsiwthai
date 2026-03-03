@@ -138,18 +138,29 @@
     /* Hero */
     .hero { min-height: auto; display: flex; align-items: center; padding-top: 100px; padding-bottom: 64px; position: relative; overflow: hidden; --mx: 50%; --my: 50%; }
     .hero::before { content: ''; position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(112, 92, 246, 0.25) 0%, transparent 70%); pointer-events: none; left: var(--mx); top: var(--my); transform: translate(-50%, -50%); transition: left 0.3s ease-out, top 0.3s ease-out; }
-    .hero::after { content: ''; position: absolute; bottom: -20%; left: -10%; width: 50%; height: 60%; background: radial-gradient(circle, var(--lime-glow) 0%, transparent 50%); pointer-events: none; }
-    .hero-content { position: relative; z-index: 1; max-width: 900px; }
+    .hero::after { content: ''; position: absolute; bottom: -20%; left: -10%; width: 50%; height: 60%; background: radial-gradient(circle, var(--lime-glow) 0%, transparent 50%); pointer-events: none; z-index: 0; }
+    @media (max-width: 868px) { .hero::after { display: none; } }
+    .hero-layout { display: grid; grid-template-columns: 55% 50%; align-items: start; padding-top: 24px; }
+    .hero-content { position: relative; z-index: 2; }
     .hero-eyebrow { font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--lime); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
     .hero-eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--lime); }
-    .hero h1 { margin-bottom: 28px; }
-    .hero .subtitle { font-size: 1.375rem; margin-bottom: 48px; max-width: 680px; }
-    .hero-cta { display: flex; gap: 16px; margin-bottom: 48px; }
+    .hero h1 { font-size: clamp(2.5rem, 4.5vw, 3.75rem); margin-bottom: 28px; }
+    .hero .subtitle { font-size: 1.25rem; margin-bottom: 40px; }
+    .hero-cta { display: flex; gap: 16px; }
     @media (max-width: 600px) { .hero-cta { flex-direction: column; } }
-    .hero-stats { display: flex; gap: 48px; padding-top: 48px; border-top: 1px solid var(--border-color); }
-    @media (max-width: 600px) { .hero-stats { flex-wrap: wrap; gap: 32px; } }
+    .hero-video { position: relative; z-index: 1; justify-self: end; width: 100%; max-width: 520px; border-radius: var(--radius-xl); overflow: hidden; border: 1px solid var(--border-hover); box-shadow: 0 24px 80px rgba(0, 0, 0, 0.4); margin-top: 44px; }
+    .hero-video video { width: 100%; height: auto; display: block; }
+    .hero-stats { position: relative; z-index: 2; display: flex; justify-content: space-between; gap: 32px; padding-top: 48px; margin-top: 48px; border-top: 1px solid var(--border-color); }
+    @media (max-width: 600px) { .hero-stats { flex-wrap: wrap; gap: 24px; justify-content: flex-start; } }
     .hero-stat-value { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--text-primary); display: block; }
     .hero-stat-label { font-size: 0.875rem; color: var(--text-muted); }
+    @media (max-width: 868px) {
+      .hero-layout { grid-template-columns: 1fr; gap: 40px; }
+      .hero-video { max-width: 320px; justify-self: center; margin-top: 0; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 2rem; }
+    }
 
     /* Ripple text effect */
     .ripple-char {
@@ -301,6 +312,11 @@
     /* Text content */
     .testimonial-content { display: flex; flex-direction: column; gap: 24px; }
     .testimonial-nav { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+    .testimonial-nav-mobile { display: none; align-items: center; justify-content: center; gap: 12px; margin-top: 20px; }
+    @media (max-width: 868px) {
+      .testimonial-nav { display: none; }
+      .testimonial-nav-mobile { display: flex; }
+    }
     .testimonial-result { display: block; }
     .testimonial-quote { font-size: clamp(1.0625rem, 1.8vw, 1.25rem); font-style: normal; color: var(--text-secondary); line-height: 1.7; min-height: 100px; margin: 0; }
     .testimonial-quote .word { display: inline-block; opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; margin-right: 0.3em; }
@@ -406,11 +422,30 @@
     .benefits-carousel-fade { position: absolute; top: 0; bottom: 0; width: 140px; z-index: 2; pointer-events: none; }
     .benefits-carousel-fade-left { left: 0; background: linear-gradient(90deg, var(--bg-primary) 0%, transparent 100%); }
     .benefits-carousel-fade-right { right: 0; background: linear-gradient(-90deg, var(--bg-primary) 0%, transparent 100%); }
+    .benefits-swipe-hint {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      animation: swipeHint 2s ease-in-out infinite;
+    }
+    .benefits-swipe-hint svg { width: 16px; height: 16px; }
+    @keyframes swipeHint {
+      0%, 100% { transform: translateX(0); opacity: 0.6; }
+      50% { transform: translateX(8px); opacity: 1; }
+    }
     @media (max-width: 768px) {
       .benefits-carousel-viewport { height: 340px; }
       .benefits-carousel-cylinder { width: 260px; height: 300px; }
       .benefit-face { width: 260px; height: 300px; padding: 24px; }
       .benefit-visual { height: 110px; }
+      .benefits-swipe-hint { display: flex; }
     }
 
     /* FAQ */
@@ -466,36 +501,45 @@
   <!-- HERO -->
   <section class="hero">
     <div class="container">
-      <div class="hero-content">
-        <div class="hero-eyebrow">Not a freelancer. Not a vibe coder. A product team.</div>
-        <h1 class="hero-title">
-          <span class="hero-line">Your AI app, built by</span><br>
-          <span class="hero-line accent-line">a real product team.</span>
-        </h1>
-        <p class="subtitle">
-          No learning curve. No freelancer gamble. A 40-person product team designs, builds, and ships your AI-powered app in weeks — so you don't have to figure it out alone.
-        </p>
-        <div class="hero-cta">
-          <a href="/contact" class="btn btn-primary btn-lg">Start your project</a>
-          <a href="#services" class="btn btn-outline btn-lg">What we build</a>
+      <div class="hero-layout">
+        <div class="hero-content">
+          <div class="hero-eyebrow">Not a freelancer. Not a vibe coder. A product team.</div>
+          <h1 class="hero-title">
+            <span class="hero-line">Your AI app, built by</span><br>
+            <span class="hero-line accent-line">a real product team.</span>
+          </h1>
+          <p class="subtitle">
+            No learning curve. No freelancer gamble. A 40-person product team designs, builds, and ships your AI-powered app in weeks — so you don't have to figure it out alone.
+          </p>
+          <div class="hero-cta">
+            <a href="/contact" class="btn btn-primary btn-lg">Start your project</a>
+            <a href="#services" class="btn btn-outline btn-lg">What we build</a>
+          </div>
         </div>
-        <div class="hero-stats">
-          <div>
-            <span class="hero-stat-value">350+</span>
-            <span class="hero-stat-label">Projects delivered</span>
-          </div>
-          <div>
-            <span class="hero-stat-value">90%</span>
-            <span class="hero-stat-label">Faster than traditional dev</span>
-          </div>
-          <div>
-            <span class="hero-stat-value">40+</span>
-            <span class="hero-stat-label">Team members</span>
-          </div>
-          <div>
-            <span class="hero-stat-value">3 wks</span>
-            <span class="hero-stat-label">Average time to launch</span>
-          </div>
+
+        <div class="hero-video">
+          <video autoplay loop muted playsinline>
+            <source src="video/SalesAssistantVideo.mov" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <span class="hero-stat-value">350+</span>
+          <span class="hero-stat-label">Projects delivered</span>
+        </div>
+        <div>
+          <span class="hero-stat-value">90%</span>
+          <span class="hero-stat-label">Faster than traditional dev</span>
+        </div>
+        <div>
+          <span class="hero-stat-value">40+</span>
+          <span class="hero-stat-label">Team members</span>
+        </div>
+        <div>
+          <span class="hero-stat-value">3 wks</span>
+          <span class="hero-stat-label">Average time to launch</span>
         </div>
       </div>
     </div>
@@ -795,6 +839,16 @@
                 <img src="./testimonial-photos/Matt Heffe.jpg" alt="Matt Heffe">
               </div>
             </div>
+          </div>
+          <!-- Mobile nav (right under carousel) -->
+          <div class="testimonial-nav-mobile">
+            <button class="testimonial-nav-btn" id="testimonial-prev-mobile" aria-label="Previous">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="testimonial-nav-btn" id="testimonial-next-mobile" aria-label="Next">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+            <div class="testimonial-dots testimonial-dots-mobile" id="testimonial-dots-mobile"></div>
           </div>
         </div>
         <!-- Text content (right side) -->
@@ -1113,6 +1167,10 @@
       </div>
       <div class="benefits-carousel-fade benefits-carousel-fade-left"></div>
       <div class="benefits-carousel-fade benefits-carousel-fade-right"></div>
+    </div>
+    <div class="benefits-swipe-hint">
+      Swipe to explore
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
     </div>
   </section>
 
@@ -1751,6 +1809,31 @@
 
       prevBtn.addEventListener('click', prev);
       nextBtn.addEventListener('click', next);
+
+      // Mobile nav
+      var prevBtnMobile = document.getElementById('testimonial-prev-mobile');
+      var nextBtnMobile = document.getElementById('testimonial-next-mobile');
+      var dotsMobileContainer = document.getElementById('testimonial-dots-mobile');
+      if (prevBtnMobile) prevBtnMobile.addEventListener('click', prev);
+      if (nextBtnMobile) nextBtnMobile.addEventListener('click', next);
+      if (dotsMobileContainer) {
+        testimonials.forEach(function(_, i) {
+          var dot = document.createElement('button');
+          dot.className = 'testimonial-dot' + (i === 0 ? ' active' : '');
+          dot.addEventListener('click', function() { goTo(i); });
+          dotsMobileContainer.appendChild(dot);
+        });
+      }
+
+      // Patch updateContent to also update mobile dots
+      var origUpdateContent = updateContent;
+      updateContent = function() {
+        origUpdateContent();
+        if (dotsMobileContainer) {
+          var mobileDots = dotsMobileContainer.querySelectorAll('.testimonial-dot');
+          mobileDots.forEach(function(d, i) { d.classList.toggle('active', i === current); });
+        }
+      };
 
       function resetAutoplay() {
         clearInterval(autoTimer);
