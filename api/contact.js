@@ -24,28 +24,30 @@ export default async function handler(req, res) {
   const SLACK_WEBHOOK_URL = process.env.SLACK_WEBHOOK_URL;
   const NOTIFY_EMAIL = process.env.NOTIFY_EMAIL || 'hey@lowcode.agency';
 
-  const budgetFormatted = `$${Number(budget).toLocaleString('en-US')}`;
+  // Resend requires a verified domain for custom from addresses.
+  // Use RESEND_FROM_EMAIL env var if you've verified a domain, otherwise falls back to onboarding@resend.dev
+  const RESEND_FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'AI Landing Page <onboarding@resend.dev>';
 
   // ── Send email via Resend ──
   if (RESEND_API_KEY) {
     try {
-      await fetch('https://api.resend.com/emails', {
+      const emailRes = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${RESEND_API_KEY}`,
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          from: 'AI Landing Page <noreply@nocodeappsiwthai.com>',
+          from: RESEND_FROM_EMAIL,
           to: [NOTIFY_EMAIL],
-          subject: `New Lead: ${firstName} ${lastName} — ${budgetFormatted}`,
+          subject: `New Lead: ${firstName} ${lastName} — ${budget}`,
           html: `
             <h2>New Contact Form Submission</h2>
             <table style="border-collapse:collapse;width:100%;max-width:600px;">
               <tr><td style="padding:8px;font-weight:bold;border-bottom:1px solid #eee;">Name</td><td style="padding:8px;border-bottom:1px solid #eee;">${firstName} ${lastName}</td></tr>
               <tr><td style="padding:8px;font-weight:bold;border-bottom:1px solid #eee;">Email</td><td style="padding:8px;border-bottom:1px solid #eee;"><a href="mailto:${email}">${email}</a></td></tr>
               <tr><td style="padding:8px;font-weight:bold;border-bottom:1px solid #eee;">Phone</td><td style="padding:8px;border-bottom:1px solid #eee;">${phone}</td></tr>
-              <tr><td style="padding:8px;font-weight:bold;border-bottom:1px solid #eee;">Budget</td><td style="padding:8px;border-bottom:1px solid #eee;">${budgetFormatted}</td></tr>
+              <tr><td style="padding:8px;font-weight:bold;border-bottom:1px solid #eee;">Budget</td><td style="padding:8px;border-bottom:1px solid #eee;">${budget}</td></tr>
               <tr><td style="padding:8px;font-weight:bold;border-bottom:1px solid #eee;">Source</td><td style="padding:8px;border-bottom:1px solid #eee;">${source}</td></tr>
               <tr><td style="padding:8px;font-weight:bold;vertical-align:top;">Message</td><td style="padding:8px;">${message.replace(/\n/g, '<br>')}</td></tr>
             </table>
@@ -53,6 +55,8 @@ export default async function handler(req, res) {
           `,
         }),
       });
+      const emailData = await emailRes.json();
+      if (!emailRes.ok) console.error('Resend API error:', emailData);
     } catch (e) {
       console.error('Resend error:', e);
     }
@@ -76,7 +80,7 @@ export default async function handler(req, res) {
                 { type: 'mrkdwn', text: `*Name:*\n${firstName} ${lastName}` },
                 { type: 'mrkdwn', text: `*Email:*\n<mailto:${email}|${email}>` },
                 { type: 'mrkdwn', text: `*Phone:*\n${phone}` },
-                { type: 'mrkdwn', text: `*Budget:*\n${budgetFormatted}` },
+                { type: 'mrkdwn', text: `*Budget:*\n${budget}` },
                 { type: 'mrkdwn', text: `*Source:*\n${source}` },
               ],
             },
