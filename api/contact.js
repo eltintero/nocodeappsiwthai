@@ -24,9 +24,7 @@ export default async function handler(req, res) {
   const SLACK_WEBHOOK_URL = process.env.SLACK_WEBHOOK_URL;
   const NOTIFY_EMAIL = process.env.NOTIFY_EMAIL || 'hey@lowcode.agency';
 
-  // Resend requires a verified domain for custom from addresses.
-  // Use RESEND_FROM_EMAIL env var if you've verified a domain, otherwise falls back to onboarding@resend.dev
-  const RESEND_FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'AI Landing Page <onboarding@resend.dev>';
+  const RESEND_FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'AI Landing Page <noreply@notifications.lowcodeagency.com>';
 
   // ── Send email via Resend ──
   if (RESEND_API_KEY) {
