@@ -1,0 +1,1768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Development Agency | Build Software Faster With AI | LowCode Agency</title>
+  <meta name="description" content="AI development agency that builds custom software using Cursor, Claude, Lovable, and modern AI tools. 350+ projects delivered. From idea to working product in 3 weeks.">
+  <meta name="keywords" content="AI development, AI development agency, AI software development, build with AI, AI app development, custom AI development, AI-powered development">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nocodeappsiwthai.com">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AI Development Agency | Build Software Faster With AI">
+  <meta property="og:description" content="We build custom software using AI-powered development. 350+ projects. 90% faster than traditional development.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nocodeappsiwthai.com">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LowCode Agency",
+    "alternateName": "No Code Apps With AI",
+    "url": "https://nocodeappsiwthai.com",
+    "logo": "https://www.lowcode.agency/logo.png",
+    "description": "AI development agency that builds custom software using modern AI tools. 350+ projects delivered for clients including Medtronic, American Express, and Coca-Cola.",
+    "foundingDate": "2020",
+    "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 30, "maxValue": 50 },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "601 Brickell Key Dr, Suite 700",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "postalCode": "33131",
+      "addressCountry": "US"
+    },
+    "contactPoint": { "@type": "ContactPoint", "telephone": "+1-998-478-0706", "contactType": "sales", "email": "hey@lowcode.agency" },
+    "sameAs": [
+      "https://www.linkedin.com/company/lowcodeagency",
+      "https://twitter.com/jesusvargas",
+      "https://www.youtube.com/@lowcodeagency"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "AI Software Development",
+    "provider": { "@type": "Organization", "name": "LowCode Agency" },
+    "description": "Custom AI-powered software development using modern tools like Cursor, Claude Code, Lovable, n8n, and Supabase.",
+    "areaServed": "Worldwide",
+    "serviceType": ["AI Development", "AI Agents", "Intelligent Automation", "AI-Enhanced Apps", "MVP Development"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #08080c;
+      --bg-secondary: #0f0f15;
+      --bg-card: #14141c;
+      --bg-card-hover: #1a1a24;
+      --border-color: rgba(255, 255, 255, 0.06);
+      --border-hover: rgba(255, 255, 255, 0.12);
+
+      --purple: #705CF6;
+      --purple-dark: #5a48d6;
+      --purple-light: #C5BDFA;
+      --purple-glow: rgba(112, 92, 246, 0.15);
+      --lime: #C5EF48;
+      --lime-glow: rgba(197, 239, 72, 0.1);
+
+      --text-primary: #f5f5f7;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+
+      --font-display: 'Space Grotesk', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --transition: all 0.25s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    body { font-family: var(--font-body); font-size: 16px; line-height: 1.6; color: var(--text-primary); background: var(--bg-primary); }
+    img { max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 100px 0; position: relative; }
+    @media (max-width: 768px) { section { padding: 72px 0; } }
+
+    h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 700; line-height: 1.1; color: var(--text-primary); letter-spacing: -0.02em; }
+    h1 { font-size: clamp(3rem, 6vw, 5rem); }
+    h2 { font-size: clamp(2rem, 4vw, 3.25rem); margin-bottom: 20px; }
+    h3 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); margin-bottom: 12px; }
+    h4 { font-size: 1.125rem; margin-bottom: 8px; }
+    p { color: var(--text-secondary); margin-bottom: 16px; }
+    .text-center { text-align: center; }
+
+    .text-gradient {
+      background: linear-gradient(135deg, var(--purple) 0%, var(--purple-light) 50%, var(--lime) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    .subtitle { font-size: 1.25rem; color: var(--text-secondary); max-width: 640px; line-height: 1.6; }
+    .label { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--purple-light); margin-bottom: 16px; display: block; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 16px 32px; font-family: var(--font-display); font-size: 1rem; font-weight: 600; border-radius: var(--radius-md); border: none; cursor: pointer; transition: var(--transition); text-decoration: none; }
+    .btn-primary { background: var(--purple); color: #fff; }
+    .btn-primary:hover { background: var(--purple-dark); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(112, 92, 246, 0.3); }
+    .btn-outline { background: transparent; color: var(--text-primary); border: 1px solid var(--border-hover); }
+    .btn-outline:hover { border-color: var(--purple); color: var(--purple-light); }
+    .btn-white { background: #fff; color: var(--bg-primary); }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(255, 255, 255, 0.15); }
+    .btn-lg { padding: 20px 40px; font-size: 1.125rem; }
+
+    /* Nav */
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 16px 0; background: rgba(8, 8, 12, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border-color); }
+    .nav .container { display: flex; justify-content: space-between; align-items: center; }
+    .nav-logo { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; color: var(--text-primary); display: flex; align-items: center; gap: 8px; }
+    .nav-logo .slash { color: var(--purple); }
+    .nav-cta { padding: 10px 24px; font-size: 0.875rem; }
+
+    /* Hero */
+    .hero { min-height: auto; display: flex; align-items: center; padding-top: 100px; padding-bottom: 64px; position: relative; overflow: hidden; --mx: 50%; --my: 50%; }
+    .hero::before { content: ''; position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(112, 92, 246, 0.25) 0%, transparent 70%); pointer-events: none; left: var(--mx); top: var(--my); transform: translate(-50%, -50%); transition: left 0.3s ease-out, top 0.3s ease-out; }
+    .hero::after { content: ''; position: absolute; bottom: -20%; left: -10%; width: 50%; height: 60%; background: radial-gradient(circle, var(--lime-glow) 0%, transparent 50%); pointer-events: none; }
+    .hero-content { position: relative; z-index: 1; max-width: 900px; }
+    .hero-eyebrow { font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--lime); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+    .hero-eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--lime); }
+    .hero h1 { margin-bottom: 28px; }
+    .hero .subtitle { font-size: 1.375rem; margin-bottom: 48px; max-width: 680px; }
+    .hero-cta { display: flex; gap: 16px; margin-bottom: 48px; }
+    @media (max-width: 600px) { .hero-cta { flex-direction: column; } }
+    .hero-stats { display: flex; gap: 48px; padding-top: 48px; border-top: 1px solid var(--border-color); }
+    @media (max-width: 600px) { .hero-stats { flex-wrap: wrap; gap: 32px; } }
+    .hero-stat-value { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--text-primary); display: block; }
+    .hero-stat-label { font-size: 0.875rem; color: var(--text-muted); }
+
+    /* Ripple text effect */
+    .ripple-char {
+      display: inline-block;
+      transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1), opacity 0.5s ease;
+      will-change: transform;
+      cursor: default;
+    }
+    .accent-char { color: var(--lime); -webkit-text-fill-color: var(--lime); }
+
+    /* Marquee */
+    .marquee-section { padding: 0; overflow: hidden; background: var(--lime); }
+    .marquee { display: flex; animation: marquee 30s linear infinite; }
+    .marquee-content { display: flex; align-items: center; flex-shrink: 0; padding: 18px 0; }
+    .marquee-item { font-family: var(--font-display); font-size: 0.875rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: var(--bg-primary); white-space: nowrap; padding: 0 24px; }
+    .marquee-sep { color: var(--purple); padding: 0 8px; font-family: var(--font-mono); font-weight: 700; }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    /* Tool logos */
+    .tools-section { padding: 80px 0; background: var(--bg-secondary); }
+    .tools-header { text-align: center; margin-bottom: 48px; }
+    .tools-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 16px; }
+    @media (max-width: 768px) { .tools-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
+    @media (max-width: 480px) { .tools-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tool-logo { display: flex; flex-direction: column; align-items: center; gap: 14px; opacity: 0.5; transition: var(--transition); }
+    .tool-logo:hover { opacity: 1; }
+    .tool-icon { width: 100%; aspect-ratio: 1; max-width: 120px; margin: 0 auto; background: var(--bg-card); border: none; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; transition: var(--transition); overflow: hidden; padding: 24px; }
+    .tool-icon img { width: 100%; height: 100%; object-fit: contain; }
+    .tool-logo:hover .tool-icon { background: var(--bg-card-hover); }
+    .tool-icon.spin { animation: tool-spin 0.6s cubic-bezier(0.23, 1, 0.32, 1); }
+    @keyframes tool-spin { 0% { transform: rotateY(0deg); } 100% { transform: rotateY(360deg); } }
+    .tool-name { font-family: var(--font-mono); font-size: 0.6875rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+    /* Value / Metrics */
+    .value-section { background: var(--bg-primary); }
+    .value-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    @media (max-width: 868px) { .value-grid { grid-template-columns: 1fr; gap: 48px; } }
+    .metrics-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
+    @media (max-width: 480px) { .metrics-row { grid-template-columns: 1fr; } }
+    .metric-card { padding: 28px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); text-align: center; transition: var(--transition); cursor: default; }
+    .metric-card:hover { transform: scale(1.06); border-color: var(--purple); box-shadow: 0 8px 32px var(--purple-glow); }
+    .metric-value { font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; color: var(--purple-light); display: block; line-height: 1; margin-bottom: 8px; }
+    .metric-label { font-size: 0.8125rem; color: var(--text-muted); }
+
+    /* Trust logos */
+    .trust-section { padding: 80px 0; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+    .trust-header { text-align: center; margin-bottom: 48px; }
+    .trust-header p { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--text-muted); }
+    .trust-logos { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 48px 56px; }
+    .trust-logo-card { display: flex; align-items: center; justify-content: center; transition: var(--transition); }
+    .trust-logo-card:hover { transform: translateY(-2px); }
+    .trust-logo-card img { height: 48px; width: auto; min-width: 48px; object-fit: contain; opacity: 0.4; transition: var(--transition); filter: brightness(0) invert(1); }
+    .trust-logo-card:hover img { opacity: 1; }
+
+    /* ROI */
+    .roi-section { background: var(--bg-secondary); overflow: hidden; }
+    .roi-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0; align-items: center; border-bottom: 1px solid var(--border-color); }
+    .roi-row:last-child { border-bottom: none; }
+    .roi-row:nth-child(even) { direction: rtl; }
+    .roi-row:nth-child(even) > * { direction: ltr; }
+    .roi-text-side { padding: 72px 64px; }
+    @media (max-width: 768px) { .roi-text-side { padding: 40px 24px; } }
+    .roi-text-side h3 { font-size: clamp(1.5rem, 3vw, 2.25rem); margin-bottom: 16px; }
+    .roi-text-side p { font-size: 1.0625rem; color: var(--text-secondary); margin-bottom: 16px; line-height: 1.7; }
+    .roi-text-side p:last-child { margin-bottom: 0; }
+    .roi-detail { font-family: var(--font-mono); font-size: 0.75rem; color: var(--purple-light); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 20px; display: block; }
+    .roi-big-side { display: flex; align-items: center; justify-content: center; padding: 48px; min-height: 320px; position: relative; overflow: hidden; }
+    .roi-big-number { font-family: var(--font-display); font-weight: 700; font-size: clamp(10rem, 22vw, 18rem); line-height: 0.8; letter-spacing: -0.05em; opacity: 0; transition: opacity 0.6s ease; }
+    .roi-big-number.visible { opacity: 1; }
+    .roi-row:nth-child(2) .roi-big-number { color: var(--purple-light); }
+    .roi-row:nth-child(3) .roi-big-number { color: var(--lime); }
+    .roi-row:nth-child(4) .roi-big-number { color: var(--purple-light); }
+    .roi-big-side::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
+    .roi-row:nth-child(2) .roi-big-side { background: linear-gradient(135deg, rgba(112, 92, 246, 0.1) 0%, transparent 70%); }
+    .roi-row:nth-child(3) .roi-big-side { background: linear-gradient(135deg, rgba(197, 239, 72, 0.08) 0%, transparent 70%); }
+    .roi-row:nth-child(4) .roi-big-side { background: linear-gradient(135deg, rgba(112, 92, 246, 0.1) 0%, transparent 70%); }
+    @media (max-width: 768px) {
+      .roi-row { grid-template-columns: 1fr; }
+      .roi-row:nth-child(even) { direction: ltr; }
+      .roi-big-side { min-height: 200px; }
+      .roi-big-number { font-size: 6rem !important; }
+    }
+
+    /* Speed */
+    .speed-section { background: var(--bg-primary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+    .speed-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; margin-top: 56px; }
+    @media (max-width: 868px) { .speed-layout { grid-template-columns: 1fr; gap: 48px; } }
+    .speed-grid { display: flex; flex-direction: column; gap: 24px; }
+    .speed-card { padding: 40px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); transition: var(--transition); }
+    .speed-card:hover { border-color: var(--purple); transform: scale(1.03); box-shadow: 0 8px 32px var(--purple-glow); }
+    .speed-card h3 { margin-bottom: 12px; }
+    .speed-card p { font-size: 0.9375rem; margin-bottom: 0; }
+
+    /* Timeline visual */
+    .timeline-visual { position: relative; }
+    .timeline-track { position: absolute; left: 20px; top: 0; bottom: 0; width: 2px; background: rgba(255,255,255,0.06); }
+    .timeline-track-fill { position: absolute; left: 20px; top: 0; width: 2px; height: 0; background: linear-gradient(180deg, var(--purple), var(--lime)); transition: height 0.6s cubic-bezier(0.23, 1, 0.32, 1); z-index: 1; }
+    .timeline-items { display: flex; flex-direction: column; gap: 0; position: relative; }
+    .timeline-item { display: flex; align-items: flex-start; gap: 24px; padding: 24px 0; }
+    .timeline-dot-wrap { position: relative; z-index: 2; flex-shrink: 0; width: 40px; display: flex; justify-content: center; }
+    .timeline-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.12); background: var(--bg-primary); transition: all 0.4s ease; }
+    .timeline-item.active .timeline-dot { border-color: var(--purple); background: var(--purple); box-shadow: 0 0 0 6px rgba(112, 92, 246, 0.2); animation: heartbeat-dot 0.6s ease; }
+    .timeline-item:last-child.active .timeline-dot { border-color: var(--lime); background: var(--lime); box-shadow: 0 0 0 6px rgba(197, 239, 72, 0.2); }
+    @keyframes heartbeat-dot {
+      0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(112, 92, 246, 0.4); }
+      30% { transform: scale(1.6); box-shadow: 0 0 0 10px rgba(112, 92, 246, 0.2); }
+      60% { transform: scale(0.9); }
+      100% { transform: scale(1); box-shadow: 0 0 0 6px rgba(112, 92, 246, 0.2); }
+    }
+    .timeline-week { font-family: var(--font-mono); font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 6px; display: block; transition: color 0.4s ease; }
+    .timeline-item.active .timeline-week { color: var(--purple-light); }
+    .timeline-item:last-child.active .timeline-week { color: var(--lime); }
+    .timeline-title { font-family: var(--font-display); font-weight: 600; font-size: 1.0625rem; color: var(--text-muted); margin-bottom: 4px; transition: color 0.4s ease; }
+    .timeline-item.active .timeline-title { color: var(--text-primary); }
+    .timeline-desc { font-size: 0.8125rem; color: var(--text-muted); line-height: 1.5; opacity: 0.4; transition: opacity 0.4s ease; }
+    .timeline-item.active .timeline-desc { opacity: 1; }
+    .timeline-item { opacity: 1; transform: translateX(0); }
+
+    /* Testimonial — Circular 3D Carousel */
+    .testimonial-section { padding: 100px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); overflow: hidden; }
+    .testimonial-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    @media (max-width: 868px) { .testimonial-layout { grid-template-columns: 1fr; gap: 48px; } }
+
+    /* 3D carousel */
+    .testimonial-carousel { position: relative; display: flex; flex-direction: column; align-items: center; overflow: hidden; }
+    .testimonial-carousel-track { position: relative; width: 320px; height: 400px; perspective: 1200px; }
+    .testimonial-slide { position: absolute; top: 50%; left: 50%; width: 320px; height: 400px; transform-style: preserve-3d; transition: all 0.7s cubic-bezier(0.23, 1, 0.32, 1); opacity: 0; pointer-events: none; }
+    .testimonial-slide.active { opacity: 1; transform: translate(-50%, -50%) rotateY(0deg) scale(1); z-index: 3; pointer-events: auto; }
+    .testimonial-slide.prev { opacity: 0.35; transform: translate(-65%, -50%) rotateY(15deg) scale(0.85); z-index: 2; }
+    .testimonial-slide.next { opacity: 0.35; transform: translate(-35%, -50%) rotateY(-15deg) scale(0.85); z-index: 2; }
+    .testimonial-slide.far-prev { opacity: 0; transform: translate(-80%, -50%) rotateY(25deg) scale(0.7); z-index: 1; }
+    .testimonial-slide.far-next { opacity: 0; transform: translate(-20%, -50%) rotateY(-25deg) scale(0.7); z-index: 1; }
+    .testimonial-img-wrap { width: 100%; height: 100%; border-radius: var(--radius-xl); overflow: hidden; border: 2px solid var(--border-color); box-shadow: 0 20px 60px rgba(0,0,0,0.5); transition: border-color 0.5s ease, box-shadow 0.5s ease; }
+    .testimonial-slide.active .testimonial-img-wrap { border-color: var(--purple); box-shadow: 0 24px 80px rgba(112, 92, 246, 0.3); }
+    .testimonial-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    @media (max-width: 868px) {
+      .testimonial-carousel-track { width: 280px; height: 350px; }
+      .testimonial-slide { width: 280px; height: 350px; }
+    }
+
+    /* Nav buttons & dots */
+    .testimonial-nav { display: flex; align-items: center; gap: 20px; }
+    .testimonial-nav-btn { width: 48px; height: 48px; border-radius: 50%; background: var(--purple); border: none; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); }
+    .testimonial-nav-btn:hover { background: var(--purple-dark); transform: scale(1.1); }
+    .testimonial-dots { display: flex; gap: 8px; }
+    .testimonial-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.15); border: none; cursor: pointer; transition: var(--transition); padding: 0; }
+    .testimonial-dot.active { background: var(--purple); box-shadow: 0 0 8px rgba(112, 92, 246, 0.4); }
+
+    /* Text content */
+    .testimonial-content { display: flex; flex-direction: column; gap: 24px; }
+    .testimonial-nav { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+    .testimonial-result { display: block; }
+    .testimonial-quote { font-size: clamp(1.0625rem, 1.8vw, 1.25rem); font-style: normal; color: var(--text-secondary); line-height: 1.7; min-height: 100px; margin: 0; }
+    .testimonial-quote .word { display: inline-block; opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; margin-right: 0.3em; }
+    .testimonial-quote .word.visible { opacity: 1; transform: translateY(0); }
+    .testimonial-meta { display: flex; flex-direction: column; gap: 2px; }
+    .testimonial-author { font-family: var(--font-display); font-weight: 700; color: var(--text-primary); font-size: 1.75rem; }
+    .testimonial-role { font-size: 1rem; color: var(--text-muted); }
+    .testimonial-result { font-family: var(--font-mono); font-size: 0.75rem; color: var(--lime); text-transform: uppercase; letter-spacing: 0.08em; }
+
+    /* Screenshot Carousel */
+    .carousel-section { padding: 80px 0; background: var(--bg-primary); overflow: hidden; }
+    .carousel-header { text-align: center; margin-bottom: 48px; }
+    .carousel-track { display: flex; gap: 24px; animation: scroll-carousel 40s linear infinite; width: max-content; }
+    .carousel-track:hover { animation-play-state: paused; }
+    .carousel-card { flex-shrink: 0; width: 360px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); transition: var(--transition); background: var(--bg-card); }
+    .carousel-card:hover { border-color: var(--border-hover); transform: translateY(-4px); }
+    .carousel-card img { width: 100%; height: 240px; object-fit: cover; display: block; }
+    .carousel-card-info { padding: 20px; }
+    .carousel-card-info h4 { font-size: 0.9375rem; margin-bottom: 4px; }
+    .carousel-card-info p { font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 0; }
+    @keyframes scroll-carousel { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @media (max-width: 768px) { .carousel-card { width: 280px; } .carousel-card img { height: 180px; } }
+
+    /* Services */
+    .services-section { background: var(--bg-secondary); }
+    .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 56px; }
+    @media (max-width: 768px) { .services-grid { grid-template-columns: 1fr; } }
+    .service-card { padding: 40px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); transition: var(--transition); }
+    .service-card:hover { border-color: var(--purple); background: var(--bg-card-hover); }
+    .service-number { font-family: var(--font-mono); font-size: 0.75rem; color: var(--purple-light); margin-bottom: 16px; display: block; }
+    .service-card h3 { margin-bottom: 12px; }
+    .service-card p { margin-bottom: 0; font-size: 0.9375rem; }
+
+    /* Case Studies */
+    .cases-section { background: var(--bg-primary); }
+    .cases-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px; }
+    @media (max-width: 968px) { .cases-grid { grid-template-columns: 1fr; } }
+    .case-video-card { border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); transition: var(--transition); background: var(--bg-card); cursor: pointer; }
+    .case-video-card:hover { border-color: var(--border-hover); transform: translateY(-4px); }
+    .video-wrap { position: relative; padding-bottom: 56.25%; height: 0; }
+    .video-wrap img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+    .video-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    .video-play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 2; transition: var(--transition); }
+    .video-play-btn svg { width: 68px; height: 48px; }
+    .case-video-card:hover .video-play-btn { transform: translate(-50%, -50%) scale(1.1); }
+
+    /* Process */
+    .process-section { background: var(--bg-secondary); }
+    .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px; }
+    @media (max-width: 768px) { .process-grid { grid-template-columns: 1fr; } }
+    .process-card { padding: 40px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); position: relative; transition: border-color 0.5s ease, box-shadow 0.5s ease; }
+    .process-card.glow { border-color: rgba(197, 239, 72, 0.5); box-shadow: 0 0 20px rgba(197, 239, 72, 0.1), inset 0 0 20px rgba(197, 239, 72, 0.03); }
+    .process-card.glow .process-number { color: rgba(197, 239, 72, 0.2); transition: color 0.5s ease; }
+    .process-number { font-family: var(--font-display); font-size: 4rem; font-weight: 700; color: rgba(112, 92, 246, 0.1); position: absolute; top: 16px; right: 24px; line-height: 1; transition: color 0.5s ease; }
+    .process-card h3 { margin-bottom: 16px; position: relative; }
+    .process-card p { font-size: 0.9375rem; margin-bottom: 20px; }
+    .process-deliverable { font-family: var(--font-mono); font-size: 0.75rem; color: var(--purple-light); padding-top: 16px; border-top: 1px solid var(--border-color); }
+
+    /* Benefits — 3D Carousel */
+    .benefits-section { background: var(--bg-primary); overflow: hidden; }
+    .benefits-carousel-viewport { position: relative; width: 100%; height: 380px; margin-top: 48px; perspective: 1200px; overflow: hidden; cursor: grab; user-select: none; }
+    .benefits-carousel-viewport:active { cursor: grabbing; }
+    .benefits-carousel-scene { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; perspective: 1200px; }
+    .benefits-carousel-cylinder { position: relative; width: 300px; height: 340px; transform-style: preserve-3d; transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1); }
+    .benefit-face { position: absolute; width: 300px; height: 340px; backface-visibility: hidden; padding: 32px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); display: flex; flex-direction: column; align-items: center; text-align: center; transition: opacity 0.4s ease; }
+    .benefit-visual { width: 100%; height: 140px; border-radius: var(--radius-md); margin-bottom: 20px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; flex-shrink: 0; }
+    .benefit-visual svg { width: 64px; height: 64px; position: relative; z-index: 1; }
+    .benefit-visual svg path,
+    .benefit-visual svg circle,
+    .benefit-visual svg rect,
+    .benefit-visual svg ellipse,
+    .benefit-visual svg line {
+      stroke-dasharray: 500;
+      stroke-dashoffset: 500;
+    }
+    .benefit-face.drawing .benefit-visual svg path,
+    .benefit-face.drawing .benefit-visual svg circle,
+    .benefit-face.drawing .benefit-visual svg rect,
+    .benefit-face.drawing .benefit-visual svg ellipse,
+    .benefit-face.drawing .benefit-visual svg line {
+      animation: svg-draw 2.8s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+    }
+    .benefit-face.drawing .benefit-visual svg *:nth-child(2) { animation-delay: 0.3s; }
+    .benefit-face.drawing .benefit-visual svg *:nth-child(3) { animation-delay: 0.6s; }
+    .benefit-face.drawing .benefit-visual svg *:nth-child(4) { animation-delay: 0.9s; }
+    .benefit-face.drawing .benefit-visual svg *:nth-child(5) { animation-delay: 1.1s; }
+    .benefit-face.drawing .benefit-visual svg *:nth-child(6) { animation-delay: 1.3s; }
+    .benefit-face.drawing .benefit-visual svg *:nth-child(7) { animation-delay: 1.5s; }
+    @keyframes svg-draw {
+      to { stroke-dashoffset: 0; }
+    }
+    .benefit-visual::before { content: ''; position: absolute; inset: 0; opacity: 0.15; border-radius: var(--radius-md); }
+    .benefit-visual::after { content: ''; position: absolute; width: 80px; height: 80px; border-radius: 50%; filter: blur(30px); opacity: 0.4; }
+    .benefit-face h4 { color: var(--text-primary); margin-bottom: 8px; font-size: 1.125rem; }
+    .benefit-face p { font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.5; }
+    /* Visual color variants */
+    .benefit-visual.v-lime { background: linear-gradient(135deg, rgba(197,239,72,0.08) 0%, rgba(112,92,246,0.05) 100%); }
+    .benefit-visual.v-lime svg { stroke: var(--lime); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .benefit-visual.v-lime::after { background: var(--lime); }
+    .benefit-visual.v-purple { background: linear-gradient(135deg, rgba(112,92,246,0.1) 0%, rgba(197,239,72,0.05) 100%); }
+    .benefit-visual.v-purple svg { stroke: var(--purple-light); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .benefit-visual.v-purple::after { background: var(--purple); }
+    .benefits-carousel-fade { position: absolute; top: 0; bottom: 0; width: 140px; z-index: 2; pointer-events: none; }
+    .benefits-carousel-fade-left { left: 0; background: linear-gradient(90deg, var(--bg-primary) 0%, transparent 100%); }
+    .benefits-carousel-fade-right { right: 0; background: linear-gradient(-90deg, var(--bg-primary) 0%, transparent 100%); }
+    @media (max-width: 768px) {
+      .benefits-carousel-viewport { height: 340px; }
+      .benefits-carousel-cylinder { width: 260px; height: 300px; }
+      .benefit-face { width: 260px; height: 300px; padding: 24px; }
+      .benefit-visual { height: 110px; }
+    }
+
+    /* FAQ */
+    .faq-section { background: var(--bg-secondary); }
+    .faq-grid { max-width: 800px; margin: 56px auto 0; }
+    .faq-item { border-bottom: 1px solid var(--border-color); }
+    .faq-question { padding: 24px 0; font-family: var(--font-display); font-weight: 600; font-size: 1.0625rem; color: var(--text-primary); cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: none; width: 100%; text-align: left; }
+    .faq-question::after { content: '+'; font-size: 1.5rem; color: var(--purple); flex-shrink: 0; transition: var(--transition); }
+    .faq-item.active .faq-question::after { transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+    .faq-item.active .faq-answer { max-height: 300px; }
+    .faq-answer-inner { padding-bottom: 24px; color: var(--text-secondary); font-size: 0.9375rem; line-height: 1.7; }
+
+    /* CTA */
+    .cta-section { padding: 120px 0; background: var(--bg-primary); position: relative; overflow: hidden; }
+    .cta-section::before { content: ''; position: absolute; top: -50%; left: 50%; transform: translateX(-50%); width: 120%; height: 100%; background: radial-gradient(ellipse, var(--purple-glow) 0%, transparent 60%); pointer-events: none; }
+    .cta-content { text-align: center; position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+    .cta-content h2 { margin-bottom: 20px; }
+    .cta-content p { font-size: 1.125rem; margin-bottom: 40px; color: var(--text-secondary); }
+    .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+    @media (max-width: 480px) { .cta-buttons { flex-direction: column; align-items: center; } }
+
+    /* Modal */
+    .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 1000; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease; cursor: zoom-out; padding: 24px; }
+    .modal-overlay.active { opacity: 1; visibility: visible; }
+    .modal-img { max-width: 90vw; max-height: 90vh; border-radius: var(--radius-lg); box-shadow: 0 32px 64px rgba(0,0,0,0.5); transform: scale(0.9); transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1); }
+    .modal-overlay.active .modal-img { transform: scale(1); }
+    .modal-close { position: absolute; top: 24px; right: 24px; width: 48px; height: 48px; border-radius: 50%; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: white; font-size: 1.25rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); }
+    .modal-close:hover { background: rgba(255,255,255,0.2); }
+    .carousel-card { cursor: pointer; }
+
+    /* Footer */
+    footer { padding: 40px 0; border-top: 1px solid var(--border-color); background: var(--bg-primary); }
+    .footer-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-brand { font-family: var(--font-display); font-weight: 700; font-size: 1rem; color: var(--text-muted); }
+    .footer-brand .slash { color: var(--purple); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 0.875rem; color: var(--text-muted); transition: var(--transition); }
+    .footer-links a:hover { color: var(--purple-light); }
+    .footer-copy { font-size: 0.8125rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container">
+      <a href="/" class="nav-logo">LOW <span class="slash">/</span> CODE</a>
+      <a href="https://lowcode.agency/contact" class="btn btn-primary nav-cta">Start a project</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Not a freelancer. Not a vibe coder. A product team.</div>
+        <h1 class="hero-title">
+          <span class="hero-line">Your AI app, built by</span><br>
+          <span class="hero-line accent-line">a real product team.</span>
+        </h1>
+        <p class="subtitle">
+          No learning curve. No freelancer gamble. A 40-person product team designs, builds, and ships your AI-powered app in weeks — so you don't have to figure it out alone.
+        </p>
+        <div class="hero-cta">
+          <a href="https://lowcode.agency/contact" class="btn btn-primary btn-lg">Start your project</a>
+          <a href="#services" class="btn btn-outline btn-lg">What we build</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <span class="hero-stat-value">350+</span>
+            <span class="hero-stat-label">Projects delivered</span>
+          </div>
+          <div>
+            <span class="hero-stat-value">90%</span>
+            <span class="hero-stat-label">Faster than traditional dev</span>
+          </div>
+          <div>
+            <span class="hero-stat-value">40+</span>
+            <span class="hero-stat-label">Team members</span>
+          </div>
+          <div>
+            <span class="hero-stat-value">3 wks</span>
+            <span class="hero-stat-label">Average time to launch</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee-section">
+    <div class="marquee">
+      <div class="marquee-content">
+        <span class="marquee-item">AI Development</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Custom AI Agents</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Intelligent Automation</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">AI-Enhanced Apps</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Data Intelligence</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">MVP Development</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Build Faster With AI</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Ship in Weeks</span><span class="marquee-sep">///</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span class="marquee-item">AI Development</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Custom AI Agents</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Intelligent Automation</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">AI-Enhanced Apps</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Data Intelligence</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">MVP Development</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Build Faster With AI</span><span class="marquee-sep">///</span>
+        <span class="marquee-item">Ship in Weeks</span><span class="marquee-sep">///</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS WE USE -->
+  <section class="tools-section">
+    <div class="container">
+      <div class="tools-header">
+        <span class="label">Our AI Development Stack</span>
+        <h2>Built with the best tools in AI</h2>
+      </div>
+      <div class="tools-grid" id="tools-grid">
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/cursor.svg" alt="Cursor"></div>
+          <span class="tool-name">Cursor</span>
+        </div>
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/claude.svg" alt="Claude"></div>
+          <span class="tool-name">Claude</span>
+        </div>
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/lovable.svg" alt="Lovable"></div>
+          <span class="tool-name">Lovable</span>
+        </div>
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/openai.svg" alt="OpenAI"></div>
+          <span class="tool-name">OpenAI</span>
+        </div>
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/n8n.svg" alt="n8n"></div>
+          <span class="tool-name">n8n</span>
+        </div>
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/supabase.svg" alt="Supabase"></div>
+          <span class="tool-name">Supabase</span>
+        </div>
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/vercel.svg" alt="Vercel"></div>
+          <span class="tool-name">Vercel</span>
+        </div>
+        <div class="tool-logo">
+          <div class="tool-icon"><img src="./logos/make.svg" alt="Make"></div>
+          <span class="tool-name">Make</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE / METRICS -->
+  <section class="value-section">
+    <div class="container">
+      <div class="value-grid">
+        <div>
+          <span class="label">Why AI Development</span>
+          <h2>Your business runs faster with AI that actually works</h2>
+          <p>Not another chatbot that frustrates your customers. You get AI systems trained on your data, integrated with your tools, and designed for your specific workflows.</p>
+          <p>Every system solves a real problem with measurable impact. No science projects. Just results.</p>
+        </div>
+        <div>
+          <div class="metrics-row">
+            <div class="metric-card">
+              <span class="metric-value">70%</span>
+              <span class="metric-label">Reduction in manual data entry</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">3x</span>
+              <span class="metric-label">Faster response times</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">40+</span>
+              <span class="metric-label">Hours saved per employee / month</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST LOGOS -->
+  <section class="trust-section">
+    <div class="container">
+      <div class="trust-header">
+        <p>Trusted by companies building with AI</p>
+      </div>
+      <div class="trust-logos">
+        <div class="trust-logo-card">
+          <img src="./logos/medtronic.png" alt="Medtronic">
+        </div>
+        <div class="trust-logo-card">
+          <img src="./logos/americanexpress.svg" alt="American Express">
+        </div>
+        <div class="trust-logo-card">
+          <img src="./logos/cocacola.svg" alt="Coca-Cola">
+        </div>
+        <div class="trust-logo-card">
+          <img src="./logos/sothebys.svg" alt="Sotheby's">
+        </div>
+        <div class="trust-logo-card">
+          <img src="./logos/zapier.svg" alt="Zapier">
+        </div>
+        <div class="trust-logo-card">
+          <img src="./logos/margaritaville.svg" alt="Margaritaville">
+        </div>
+        <div class="trust-logo-card">
+          <img src="./logos/dataiku.svg" alt="Dataiku">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROI -->
+  <section class="roi-section">
+    <div class="container text-center" style="padding-bottom: 48px;">
+      <span class="label">Return on Investment</span>
+      <h2>AI pays for itself — usually within 90 days</h2>
+    </div>
+    <div class="roi-row">
+      <div class="roi-text-side">
+        <span class="label">Automation</span>
+        <h3>Repetitive tasks, gone</h3>
+        <p>Your team stops doing the same thing over and over. AI handles data entry, routing, processing, and triage — automatically, around the clock.</p>
+        <p>That's not a projection. It's what our clients actually see after deployment. The 15% that remains? Edge cases that still need a human touch.</p>
+        <span class="roi-detail">of repetitive tasks automated</span>
+      </div>
+      <div class="roi-big-side">
+        <span class="roi-big-number">85%</span>
+      </div>
+    </div>
+    <div class="roi-row">
+      <div class="roi-text-side">
+        <span class="label">Speed</span>
+        <h3>Faster decisions, better outcomes</h3>
+        <p>AI analyzes in seconds what takes your team hours. You act on real-time data instead of waiting for last month's report.</p>
+        <p>Customer inquiry? Triaged instantly. Lead scored? Before your rep opens their laptop. Invoice processed? While you pour your coffee.</p>
+        <span class="roi-detail">faster decision-making with AI</span>
+      </div>
+      <div class="roi-big-side">
+        <span class="roi-big-number">60%</span>
+      </div>
+    </div>
+    <div class="roi-row">
+      <div class="roi-text-side">
+        <span class="label">Savings</span>
+        <h3>The math works in your favor</h3>
+        <p>Most clients see full ROI within the first quarter. That's not marketing fluff — it's what happens when you stop paying people to do what machines do better.</p>
+        <p>The money you save goes straight back into growth, hiring for roles that matter, or just keeping more of what you earn.</p>
+        <span class="roi-detail">average annual labor savings</span>
+      </div>
+      <div class="roi-big-side">
+        <span class="roi-big-number">$150K+</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEED -->
+  <section class="speed-section" id="speed-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="label">Speed of Delivery</span>
+        <h2>From your idea to a working product in 3 weeks</h2>
+        <p class="subtitle" style="margin: 0 auto;">You get speed without sacrificing quality.</p>
+      </div>
+      <div class="speed-layout">
+        <div class="speed-grid">
+          <div class="speed-card">
+            <h3>Practical, not theoretical</h3>
+            <p>No science projects. Every system solves a real problem in your business with measurable impact you can see.</p>
+          </div>
+          <div class="speed-card">
+            <h3>Your data, your AI</h3>
+            <p>Generic AI gives generic results. Your system understands your business, your customers, and your edge cases — because it's trained on your data.</p>
+          </div>
+          <div class="speed-card">
+            <h3>Integrated, not isolated</h3>
+            <p>AI that doesn't connect to your existing tools is useless. Your new system plugs into your CRM, ERP, and workflows from day one.</p>
+          </div>
+        </div>
+        <div class="timeline-visual" id="timeline-visual">
+          <div class="timeline-track"></div>
+          <div class="timeline-track-fill"></div>
+          <div class="timeline-items">
+            <div class="timeline-item">
+              <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+              <div>
+                <span class="timeline-week">Day 1</span>
+                <div class="timeline-title">Discovery call</div>
+                <div class="timeline-desc">You tell us about your business. We identify the highest-impact AI opportunities.</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+              <div>
+                <span class="timeline-week">Day 3</span>
+                <div class="timeline-title">Strategy & proposal</div>
+                <div class="timeline-desc">You get a clear plan with scope, timeline, and investment — no surprises.</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+              <div>
+                <span class="timeline-week">Week 1</span>
+                <div class="timeline-title">Design & architecture</div>
+                <div class="timeline-desc">Your app's UX and system design take shape. You review and approve before we build.</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+              <div>
+                <span class="timeline-week">Week 2</span>
+                <div class="timeline-title">Build & integrate</div>
+                <div class="timeline-desc">Your AI system gets built, trained on your data, and connected to your tools. Weekly demos.</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+              <div>
+                <span class="timeline-week">Week 3</span>
+                <div class="timeline-title">Test, launch & optimize</div>
+                <div class="timeline-desc">QA, deployment, monitoring. Your app is live and getting smarter with every interaction.</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+              <div>
+                <span class="timeline-week">Ongoing</span>
+                <div class="timeline-title">Support & iteration</div>
+                <div class="timeline-desc">Your system keeps improving. We monitor performance and fine-tune as your needs evolve.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL — Circular 3D Carousel -->
+  <section class="testimonial-section" id="testimonials">
+    <div class="container">
+      <div class="testimonial-layout">
+        <!-- 3D Image carousel (left side) -->
+        <div class="testimonial-carousel">
+          <div class="testimonial-carousel-track" id="testimonial-track">
+            <div class="testimonial-slide" data-index="0">
+              <div class="testimonial-img-wrap">
+                <img src="./testimonial-photos/Rob Miller - Founder.png" alt="Rob Miller">
+              </div>
+            </div>
+            <div class="testimonial-slide" data-index="1">
+              <div class="testimonial-img-wrap">
+                <img src="./testimonial-photos/Camilo Parra - CEO.png" alt="Camilo Parra">
+              </div>
+            </div>
+            <div class="testimonial-slide" data-index="2">
+              <div class="testimonial-img-wrap">
+                <img src="./testimonial-photos/Jordan Katon - Director.jpg" alt="Jordan Katon">
+              </div>
+            </div>
+            <div class="testimonial-slide" data-index="3">
+              <div class="testimonial-img-wrap">
+                <img src="./testimonial-photos/Nick Stonestreet - President.jpg" alt="Nick Stonestreet">
+              </div>
+            </div>
+            <div class="testimonial-slide" data-index="4">
+              <div class="testimonial-img-wrap">
+                <img src="./testimonial-photos/Byron Hughey- Director.png" alt="Byron Hughey">
+              </div>
+            </div>
+            <div class="testimonial-slide" data-index="5">
+              <div class="testimonial-img-wrap">
+                <img src="./testimonial-photos/Matt Heffe.jpg" alt="Matt Heffe">
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Text content (right side) -->
+        <div class="testimonial-content" id="testimonial-content">
+          <div class="testimonial-meta">
+            <span class="testimonial-author" id="testimonial-author"></span>
+            <span class="testimonial-role" id="testimonial-role"></span>
+          </div>
+          <p class="testimonial-quote" id="testimonial-quote"></p>
+          <span class="testimonial-result" id="testimonial-result"></span>
+          <div class="testimonial-nav">
+            <button class="testimonial-nav-btn" id="testimonial-prev" aria-label="Previous">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="testimonial-nav-btn" id="testimonial-next" aria-label="Next">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+            <div class="testimonial-dots" id="testimonial-dots"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOT CAROUSEL -->
+  <section class="carousel-section">
+    <div class="container">
+      <div class="carousel-header">
+        <span class="label">Our Work</span>
+        <h2>Apps we've built with AI</h2>
+      </div>
+    </div>
+    <div class="carousel-track">
+      <!-- Set 1 -->
+      <div class="carousel-card">
+        <img src="./screenshots/financlal-dashboard.png" alt="AI Financial Dashboard">
+        <div class="carousel-card-info">
+          <h4>AI Financial Assistant</h4>
+          <p>Data Intelligence</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/research-bot.png" alt="Research Bot Dashboard">
+        <div class="carousel-card-info">
+          <h4>Research Bot</h4>
+          <p>AI Agent</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/ai-video-recorder.png" alt="Video Message Scheduler">
+        <div class="carousel-card-info">
+          <h4>Video Message Scheduler</h4>
+          <p>Mobile App</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/employee-feedback.png" alt="Employee Feedback Dashboard">
+        <div class="carousel-card-info">
+          <h4>Employee Feedback</h4>
+          <p>Business App</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/research-bot-1.png" alt="Research Bot Template Editor">
+        <div class="carousel-card-info">
+          <h4>Slack Report Builder</h4>
+          <p>Intelligent Automation</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/ai-video-recorder-1.png" alt="Video Message Creator">
+        <div class="carousel-card-info">
+          <h4>Video Message Creator</h4>
+          <p>Mobile App</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/research-bot-2.png" alt="AI Prompt Configuration">
+        <div class="carousel-card-info">
+          <h4>AI Prompt Config</h4>
+          <p>AI Agent</p>
+        </div>
+      </div>
+      <!-- Set 2 (duplicate for infinite scroll) -->
+      <div class="carousel-card">
+        <img src="./screenshots/financlal-dashboard.png" alt="AI Financial Dashboard">
+        <div class="carousel-card-info">
+          <h4>AI Financial Assistant</h4>
+          <p>Data Intelligence</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/research-bot.png" alt="Research Bot Dashboard">
+        <div class="carousel-card-info">
+          <h4>Research Bot</h4>
+          <p>AI Agent</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/ai-video-recorder.png" alt="Video Message Scheduler">
+        <div class="carousel-card-info">
+          <h4>Video Message Scheduler</h4>
+          <p>Mobile App</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/employee-feedback.png" alt="Employee Feedback Dashboard">
+        <div class="carousel-card-info">
+          <h4>Employee Feedback</h4>
+          <p>Business App</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/research-bot-1.png" alt="Research Bot Template Editor">
+        <div class="carousel-card-info">
+          <h4>Slack Report Builder</h4>
+          <p>Intelligent Automation</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/ai-video-recorder-1.png" alt="Video Message Creator">
+        <div class="carousel-card-info">
+          <h4>Video Message Creator</h4>
+          <p>Mobile App</p>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="./screenshots/research-bot-2.png" alt="AI Prompt Configuration">
+        <div class="carousel-card-info">
+          <h4>AI Prompt Config</h4>
+          <p>AI Agent</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="text-center">
+        <span class="label">What We Build</span>
+        <h2>AI development services</h2>
+        <p class="subtitle" style="margin: 0 auto;">Solutions tailored to your business needs, built with modern AI tools.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-number">01</span>
+          <h3>AI Agents & Assistants</h3>
+          <p>Custom AI that handles customer support, internal questions, or data analysis — trained on your specific knowledge base.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-number">02</span>
+          <h3>Intelligent Automation</h3>
+          <p>Workflows that think. Document processing, lead qualification, data extraction, and decision routing that adapts to context.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-number">03</span>
+          <h3>AI-Enhanced Apps</h3>
+          <p>Business applications supercharged with AI features — smart search, recommendations, predictions, and summaries.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-number">04</span>
+          <h3>Data Intelligence</h3>
+          <p>Turn your data into decisions. AI that analyzes patterns, surfaces insights, and alerts you to what matters.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-number">05</span>
+          <h3>MVP Development</h3>
+          <p>Validate your idea in weeks, not months. AI-accelerated development means faster prototypes, faster feedback, faster product-market fit.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-number">06</span>
+          <h3>Business Apps & SaaS</h3>
+          <p>Internal tools, client portals, marketplaces, and SaaS products — built on the optimal stack for your use case.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES — Videos -->
+  <section class="cases-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="label">Case Studies</span>
+        <h2>AI in action</h2>
+        <p class="subtitle" style="margin: 0 auto;">See how we build with AI — real projects, real walkthroughs.</p>
+      </div>
+      <div class="cases-grid">
+        <div class="case-video-card" data-video="MKiarA-CtS8">
+          <div class="video-wrap">
+            <img src="https://img.youtube.com/vi/MKiarA-CtS8/maxresdefault.jpg" alt="Case Study Video" loading="lazy">
+            <div class="video-play-btn">
+              <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24L27 14v20" fill="white"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="case-video-card" data-video="v93ehh6fH5M">
+          <div class="video-wrap">
+            <img src="https://img.youtube.com/vi/v93ehh6fH5M/maxresdefault.jpg" alt="Case Study Video" loading="lazy">
+            <div class="video-play-btn">
+              <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24L27 14v20" fill="white"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="case-video-card" data-video="5tGeoGkl3tc">
+          <div class="video-wrap">
+            <img src="https://img.youtube.com/vi/5tGeoGkl3tc/maxresdefault.jpg" alt="Case Study Video" loading="lazy">
+            <div class="video-play-btn">
+              <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24L27 14v20" fill="white"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="label">How We Work</span>
+        <h2>How you get your AI system</h2>
+        <p class="subtitle" style="margin: 0 auto;">A proven process that delivers results — and keeps you in the loop.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-card">
+          <span class="process-number">01</span>
+          <h3>Discover</h3>
+          <p>You get a clear map of where AI will have the biggest impact on your business. Not everything needs AI — you only invest in what actually moves the needle.</p>
+          <div class="process-deliverable">Deliverable: AI opportunity assessment with ROI projections</div>
+        </div>
+        <div class="process-card">
+          <span class="process-number">02</span>
+          <h3>Build & Train</h3>
+          <p>Your system gets built, trained on your data, and integrated with your existing tools. You see progress weekly, not just at the end.</p>
+          <div class="process-deliverable">Deliverable: Working system with documentation</div>
+        </div>
+        <div class="process-card">
+          <span class="process-number">03</span>
+          <h3>Deploy & Optimize</h3>
+          <p>Launch is just the beginning. Your system gets monitored, fine-tuned based on real usage, and keeps getting smarter over time.</p>
+          <div class="process-deliverable">Deliverable: Production deployment + ongoing optimization</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS — 3D Carousel -->
+  <section class="benefits-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="label">Benefits</span>
+        <h2>What AI means for your business</h2>
+      </div>
+    </div>
+    <div class="benefits-carousel-viewport" id="benefits-carousel">
+      <div class="benefits-carousel-scene">
+        <div class="benefits-carousel-cylinder" id="benefits-cylinder">
+          <div class="benefit-face">
+            <div class="benefit-visual v-lime">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="28" r="14" stroke-width="1.5"/><path d="M26 42v4a6 6 0 0012 0v-4" stroke-width="1.5"/><path d="M20 28h-6M44 28h6M26 18l-4-4M38 18l4-4" stroke-width="1.5"/><circle cx="32" cy="28" r="4" fill="currentColor" opacity="0.3" stroke="none"/></svg>
+            </div>
+            <h4>Work that does itself</h4>
+            <p>Repetitive tasks handled automatically, 24/7</p>
+          </div>
+          <div class="benefit-face">
+            <div class="benefit-visual v-purple">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" stroke-width="1.5"/><path d="M32 14v18l12 7" stroke-width="2"/><circle cx="32" cy="32" r="3" fill="currentColor" opacity="0.3" stroke="none"/><path d="M32 10v4M54 32h-4M32 54v-4M10 32h4" stroke-width="1" opacity="0.4"/></svg>
+            </div>
+            <h4>Faster decisions</h4>
+            <p>AI analyzes in seconds what takes humans hours</p>
+          </div>
+          <div class="benefit-face">
+            <div class="benefit-visual v-lime">
+              <svg viewBox="0 0 64 64"><path d="M32 4L10 16v14c0 12.5 8.9 24.2 22 28 13.1-3.8 22-15.5 22-28V16L32 4z" stroke-width="1.5" fill="none"/><path d="M23 30l6 6 12-12" stroke-width="2.5"/><path d="M32 4L10 16v14c0 12.5 8.9 24.2 22 28 13.1-3.8 22-15.5 22-28V16L32 4z" fill="currentColor" opacity="0.05" stroke="none"/></svg>
+            </div>
+            <h4>Consistent quality</h4>
+            <p>No tired Fridays, no Monday mistakes</p>
+          </div>
+          <div class="benefit-face">
+            <div class="benefit-visual v-purple">
+              <svg viewBox="0 0 64 64"><path d="M8 52l12-16 10 8 14-20 12 10" stroke-width="2" fill="none"/><path d="M48 24l8-2-2 8" stroke-width="1.5" fill="none"/><rect x="8" y="52" width="48" height="2" rx="1" fill="currentColor" opacity="0.15" stroke="none"/><circle cx="20" cy="36" r="2" fill="currentColor" opacity="0.3" stroke="none"/><circle cx="30" cy="44" r="2" fill="currentColor" opacity="0.3" stroke="none"/><circle cx="44" cy="24" r="2" fill="currentColor" opacity="0.3" stroke="none"/></svg>
+            </div>
+            <h4>Scale without hiring</h4>
+            <p>Handle 10x volume with the same team</p>
+          </div>
+          <div class="benefit-face">
+            <div class="benefit-visual v-lime">
+              <svg viewBox="0 0 64 64"><ellipse cx="32" cy="32" rx="20" ry="22" stroke-width="1.5" fill="none"/><path d="M22 24c0 0 4-4 10-4s10 4 10 4" stroke-width="1.5" fill="none"/><path d="M18 36c2 8 8 14 14 14s12-6 14-14" stroke-width="1.5" fill="none"/><path d="M32 10v44M12 32h40" stroke-width="0.75" opacity="0.3"/><circle cx="28" cy="28" r="2" fill="currentColor" opacity="0.2" stroke="none"/><circle cx="36" cy="38" r="3" fill="currentColor" opacity="0.15" stroke="none"/></svg>
+            </div>
+            <h4>Knowledge preserved</h4>
+            <p>AI captures expertise before people leave</p>
+          </div>
+          <div class="benefit-face">
+            <div class="benefit-visual v-purple">
+              <svg viewBox="0 0 64 64"><rect x="6" y="10" width="52" height="36" rx="4" stroke-width="1.5" fill="none"/><path d="M6 46h52M28 46v8M36 46v8M24 54h16" stroke-width="1.5" fill="none"/><rect x="12" y="16" width="10" height="14" rx="1" fill="currentColor" opacity="0.15" stroke="none"/><rect x="12" y="32" width="10" height="4" rx="1" fill="currentColor" opacity="0.1" stroke="none"/><path d="M26 30l6-8 4 5 8-11" stroke-width="1.5" fill="none"/><circle cx="46" cy="20" r="4" fill="currentColor" opacity="0.1" stroke="none"/></svg>
+            </div>
+            <h4>Real-time insights</h4>
+            <p>Know what's happening now, not last month</p>
+          </div>
+          <div class="benefit-face">
+            <div class="benefit-visual v-lime">
+              <svg viewBox="0 0 64 64"><path d="M32 4l8 16h18l-14 11 5 17-17-10-17 10 5-17L6 20h18l8-16z" stroke-width="1.5" fill="none"/><path d="M32 4l8 16h18l-14 11 5 17-17-10-17 10 5-17L6 20h18l8-16z" fill="currentColor" opacity="0.06" stroke="none"/><circle cx="32" cy="30" r="6" fill="currentColor" opacity="0.12" stroke="none"/></svg>
+            </div>
+            <h4>Competitive advantage</h4>
+            <p>Move faster than companies still doing things manually</p>
+          </div>
+          <div class="benefit-face">
+            <div class="benefit-visual v-purple">
+              <svg viewBox="0 0 64 64"><circle cx="22" cy="22" r="8" stroke-width="1.5" fill="none"/><circle cx="42" cy="22" r="8" stroke-width="1.5" fill="none"/><path d="M10 52v-4a12 12 0 0124 0v4" stroke-width="1.5" fill="none"/><path d="M30 52v-4c0-3.4 1.4-6.4 3.6-8.6" stroke-width="1.5" fill="none" opacity="0.5"/><path d="M54 52v-4a12 12 0 00-12-12" stroke-width="1.5" fill="none"/><path d="M18 56h28" stroke-width="1" opacity="0.3"/><circle cx="32" cy="10" r="3" fill="currentColor" opacity="0.1" stroke="none"/></svg>
+            </div>
+            <h4>Happy employees</h4>
+            <p>Your team works on interesting problems, not busywork</p>
+          </div>
+        </div>
+      </div>
+      <div class="benefits-carousel-fade benefits-carousel-fade-left"></div>
+      <div class="benefits-carousel-fade benefits-carousel-fade-right"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="label">FAQ</span>
+        <h2>Questions about AI development</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-question">Is AI really ready for business use?</button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes — but it depends on the application. We focus on AI that's mature and reliable: language processing, document analysis, workflow automation, and decision support. We don't chase bleeding-edge tech that isn't ready for production.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What about data security?</button>
+          <div class="faq-answer"><div class="faq-answer-inner">Your data stays yours. We build systems that can run on your infrastructure, use enterprise-grade AI providers with SOC 2 compliance, and never train public models on your data.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How much does custom AI development cost?</button>
+          <div class="faq-answer"><div class="faq-answer-inner">AI development projects typically start at $10,000 for focused automation and range to $50,000+ for comprehensive AI systems. We provide detailed estimates after understanding your specific needs during a free discovery call.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Will AI replace my employees?</button>
+          <div class="faq-answer"><div class="faq-answer-inner">Our clients use AI to amplify their teams, not replace them. AI handles the repetitive work so your people can focus on judgment, creativity, and relationships — the things humans do best.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What if the AI makes mistakes?</button>
+          <div class="faq-answer"><div class="faq-answer-inner">All AI systems need human oversight for edge cases. We build in confidence thresholds, escalation paths, and monitoring so you catch issues before they become problems.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How long does an AI development project take?</button>
+          <div class="faq-answer"><div class="faq-answer-inner">Most AI projects go from idea to working system in 3 weeks. Focused automations can be faster. Complex multi-system builds may take 6-10 weeks. We give you a clear timeline after our discovery call.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What AI tools and platforms do you use?</button>
+          <div class="faq-answer"><div class="faq-answer-inner">We use the best tool for each job: Cursor and Claude Code for AI-assisted development, Lovable for rapid prototyping, n8n and Make for automation, Supabase for databases, OpenAI and Anthropic APIs for AI features, and platforms like Bubble and FlutterFlow when they're the right fit.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Is AI really ready for business use?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — but it depends on the application. We focus on AI that's mature and reliable: language processing, document analysis, workflow automation, and decision support." } },
+      { "@type": "Question", "name": "How much does custom AI development cost?", "acceptedAnswer": { "@type": "Answer", "text": "AI development projects typically start at $10,000 for focused automation and range to $50,000+ for comprehensive AI systems." } },
+      { "@type": "Question", "name": "How long does an AI development project take?", "acceptedAnswer": { "@type": "Answer", "text": "Most AI projects go from idea to working system in 3 weeks. Focused automations can be faster. Complex multi-system builds may take 6-10 weeks." } },
+      { "@type": "Question", "name": "What about data security?", "acceptedAnswer": { "@type": "Answer", "text": "Your data stays yours. We build systems that can run on your infrastructure, use enterprise-grade AI providers with SOC 2 compliance, and never train public models on your data." } },
+      { "@type": "Question", "name": "What AI tools and platforms do you use?", "acceptedAnswer": { "@type": "Answer", "text": "We use the best tool for each job: Cursor and Claude Code for AI-assisted development, Lovable for rapid prototyping, n8n and Make for automation, Supabase for databases, OpenAI and Anthropic APIs for AI features." } }
+    ]
+  }
+  </script>
+
+  <!-- FINAL CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <span class="label">Get Started</span>
+        <h2>Ready to get your AI app built?</h2>
+        <p>Tell us about your project. You'll get a clear picture of what's possible, what it costs, and how fast you can have it — no pressure, no jargon.</p>
+        <div class="cta-buttons">
+          <a href="https://lowcode.agency/contact" class="btn btn-primary btn-lg">Start your project</a>
+          <a href="https://lowcode.agency" class="btn btn-outline btn-lg">Learn more about us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <span class="footer-brand">LOW <span class="slash">/</span> CODE</span>
+        <div class="footer-links">
+          <a href="https://lowcode.agency">lowcode.agency</a>
+          <a href="https://lowcode.agency/contact">Contact</a>
+          <a href="https://www.linkedin.com/company/lowcodeagency">LinkedIn</a>
+          <a href="https://www.youtube.com/@lowcodeagency">YouTube</a>
+        </div>
+        <span class="footer-copy">&copy; 2026 LowCode Agency. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image Modal -->
+  <div class="modal-overlay" id="img-modal">
+    <button class="modal-close" aria-label="Close">&times;</button>
+    <img class="modal-img" id="modal-img" src="" alt="Screenshot">
+  </div>
+
+  <script>
+    // ========================================
+    // Water ripple effect on hero heading
+    // ========================================
+    (function() {
+      var lines = document.querySelectorAll('.hero-line');
+      lines.forEach(function(line) {
+        var text = line.textContent;
+        var isAccent = line.classList.contains('accent-line');
+        line.textContent = '';
+        line.setAttribute('aria-label', text);
+
+        for (var i = 0; i < text.length; i++) {
+          var ch = text[i];
+          var span = document.createElement('span');
+          span.className = 'ripple-char' + (isAccent ? ' accent-char' : '');
+          span.textContent = ch === ' ' ? '\u00A0' : ch;
+          span.setAttribute('aria-hidden', 'true');
+          line.appendChild(span);
+        }
+      });
+
+      var hero = document.querySelector('.hero');
+      var chars = document.querySelectorAll('.ripple-char');
+      var raf;
+
+      hero.addEventListener('mousemove', function(e) {
+        if (raf) cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(function() {
+          chars.forEach(function(c) {
+            var rect = c.getBoundingClientRect();
+            var cx = rect.left + rect.width / 2;
+            var cy = rect.top + rect.height / 2;
+            var dist = Math.hypot(e.clientX - cx, e.clientY - cy);
+            var radius = 220;
+
+            if (dist < radius) {
+              var t = 1 - dist / radius;
+              var wave = Math.sin(t * Math.PI);
+              var y = wave * -28 * t;
+              var s = 1 + wave * 0.1;
+              c.style.transform = 'translateY(' + y + 'px) scale(' + s + ')';
+            } else {
+              c.style.transform = '';
+            }
+          });
+        });
+      });
+
+      hero.addEventListener('mouseleave', function() {
+        chars.forEach(function(c) {
+          c.style.transform = '';
+        });
+      });
+    })();
+
+    // ========================================
+    // Hero gradient follows cursor
+    // ========================================
+    (function() {
+      var hero = document.querySelector('.hero');
+      hero.addEventListener('mousemove', function(e) {
+        var rect = hero.getBoundingClientRect();
+        var x = ((e.clientX - rect.left) / rect.width * 100);
+        var y = ((e.clientY - rect.top) / rect.height * 100);
+        hero.style.setProperty('--mx', x + '%');
+        hero.style.setProperty('--my', y + '%');
+      });
+      hero.addEventListener('mouseleave', function() {
+        hero.style.setProperty('--mx', '50%');
+        hero.style.setProperty('--my', '50%');
+      });
+    })();
+
+    // ========================================
+    // FAQ accordion
+    // ========================================
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = this.parentElement;
+        var isActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(function(i) {
+          i.classList.remove('active');
+        });
+        if (!isActive) item.classList.add('active');
+      });
+    });
+
+    // ========================================
+    // ROI counter animation on scroll
+    // ========================================
+    (function() {
+      var numbers = document.querySelectorAll('.roi-big-number');
+      if (!numbers.length) return;
+
+      var animated = new Set();
+
+      function animateCounter(el) {
+        var raw = el.textContent.trim();
+        var prefix = '';
+        var suffix = '';
+        var target = 0;
+
+        if (raw.indexOf('$') === 0) {
+          prefix = '$';
+          raw = raw.substring(1);
+        }
+        if (raw.indexOf('%') !== -1) {
+          suffix = '%';
+          raw = raw.replace('%', '');
+        }
+        if (raw.indexOf('+') !== -1) {
+          suffix = raw.indexOf('%') !== -1 ? '%' : suffix;
+          suffix += '+';
+          raw = raw.replace('+', '').replace('%', '');
+        }
+        if (raw.indexOf('K') !== -1) {
+          suffix = 'K' + suffix;
+          raw = raw.replace('K', '');
+          target = parseFloat(raw);
+        } else {
+          target = parseFloat(raw);
+        }
+
+        if (isNaN(target)) {
+          el.classList.add('visible');
+          return;
+        }
+
+        var duration = 1600;
+        var startTime = null;
+        var useK = el.textContent.indexOf('K') !== -1;
+
+        function step(ts) {
+          if (!startTime) startTime = ts;
+          var progress = Math.min((ts - startTime) / duration, 1);
+          var ease = 1 - Math.pow(1 - progress, 3);
+          var current = Math.round(target * ease);
+
+          el.textContent = prefix + current + suffix;
+
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = prefix + target + suffix;
+          }
+        }
+
+        el.classList.add('visible');
+        requestAnimationFrame(step);
+      }
+
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting && !animated.has(entry.target)) {
+            animated.add(entry.target);
+            animateCounter(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      numbers.forEach(function(n) { observer.observe(n); });
+    })();
+
+    // ========================================
+    // Timeline heartbeat animation
+    // ========================================
+    (function() {
+      var items = document.querySelectorAll('.timeline-item');
+      var trackFill = document.querySelector('.timeline-track-fill');
+      if (!items.length) return;
+
+      var triggered = false;
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting && !triggered) {
+            triggered = true;
+            runHeartbeat();
+          }
+        });
+      }, { threshold: 0.15 });
+
+      observer.observe(document.getElementById('timeline-visual'));
+
+      function runHeartbeat() {
+        var total = items.length;
+        items.forEach(function(item, i) {
+          setTimeout(function() {
+            item.classList.add('active');
+            // Update track fill height
+            if (trackFill) {
+              var container = document.getElementById('timeline-visual');
+              var containerTop = container.getBoundingClientRect().top;
+              var currentDot = item.querySelector('.timeline-dot-wrap');
+              var dotRect = currentDot.getBoundingClientRect();
+              var fillH = dotRect.top + dotRect.height / 2 - containerTop;
+              trackFill.style.height = fillH + 'px';
+            }
+          }, i * 600);
+        });
+      }
+    })();
+
+    // ========================================
+    // Random spin animation on tool logos
+    // ========================================
+    (function() {
+      var icons = document.querySelectorAll('#tools-grid .tool-icon');
+      if (!icons.length) return;
+
+      function spinRandom() {
+        var idx = Math.floor(Math.random() * icons.length);
+        var icon = icons[idx];
+        if (icon.classList.contains('spin')) return;
+        icon.classList.add('spin');
+        icon.addEventListener('animationend', function handler() {
+          icon.classList.remove('spin');
+          icon.removeEventListener('animationend', handler);
+        });
+      }
+
+      icons.forEach(function(icon, i) {
+        setTimeout(function() {
+          icon.classList.add('spin');
+          icon.addEventListener('animationend', function handler() {
+            icon.classList.remove('spin');
+            icon.removeEventListener('animationend', handler);
+          });
+        }, i * 200);
+      });
+
+      setInterval(spinRandom, 1800);
+    })();
+
+    // ========================================
+    // Screenshot modal
+    // ========================================
+    (function() {
+      var modal = document.getElementById('img-modal');
+      var modalImg = document.getElementById('modal-img');
+      var closeBtn = modal.querySelector('.modal-close');
+
+      document.querySelectorAll('.carousel-card').forEach(function(card) {
+        card.addEventListener('click', function() {
+          var img = this.querySelector('img');
+          if (!img) return;
+          modalImg.src = img.src;
+          modalImg.alt = img.alt;
+          modal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      function closeModal() {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      closeBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeModal();
+      });
+    })();
+
+    // ========================================
+    // Benefits 3D Carousel
+    // ========================================
+    (function() {
+      var cylinder = document.getElementById('benefits-cylinder');
+      var viewport = document.getElementById('benefits-carousel');
+      var faces = cylinder.querySelectorAll('.benefit-face');
+      var count = faces.length;
+      var angle = 360 / count;
+      var radius = Math.round((300 / 2) / Math.tan(Math.PI / count)) + 40;
+      var currentRotation = 0;
+      var autoTimer;
+      var isDragging = false;
+      var startX = 0;
+      var dragRotation = 0;
+
+      // Position each face around the cylinder
+      faces.forEach(function(face, i) {
+        face.style.transform = 'rotateY(' + (i * angle) + 'deg) translateZ(' + radius + 'px)';
+      });
+
+      var lastFront = -1;
+
+      function getFrontFace() {
+        var norm = (((-currentRotation) % 360) + 360) % 360;
+        return Math.round(norm / angle) % count;
+      }
+
+      function triggerDraw() {
+        var front = getFrontFace();
+        if (front === lastFront) return;
+        lastFront = front;
+        faces.forEach(function(f) { f.classList.remove('drawing'); });
+        // Force reflow to restart animation
+        void faces[front].offsetWidth;
+        faces[front].classList.add('drawing');
+      }
+
+      function rotate(deg) {
+        currentRotation = deg;
+        cylinder.style.transform = 'translateZ(-' + radius + 'px) rotateY(' + deg + 'deg)';
+        triggerDraw();
+      }
+
+      function autoAdvance() {
+        currentRotation -= angle;
+        cylinder.style.transition = 'transform 0.8s cubic-bezier(0.23, 1, 0.32, 1)';
+        rotate(currentRotation);
+      }
+
+      function startAuto() {
+        stopAuto();
+        autoTimer = setInterval(autoAdvance, 3000);
+      }
+
+      function stopAuto() {
+        clearInterval(autoTimer);
+      }
+
+      // Drag handlers
+      function onPointerDown(e) {
+        isDragging = true;
+        startX = e.clientX || e.touches[0].clientX;
+        dragRotation = currentRotation;
+        cylinder.style.transition = 'none';
+        stopAuto();
+      }
+
+      function onPointerMove(e) {
+        if (!isDragging) return;
+        var x = e.clientX || (e.touches && e.touches[0].clientX);
+        if (x === undefined) return;
+        var delta = x - startX;
+        rotate(dragRotation + delta * 0.3);
+      }
+
+      function onPointerUp() {
+        if (!isDragging) return;
+        isDragging = false;
+        // Snap to nearest face
+        var snapped = Math.round(currentRotation / angle) * angle;
+        cylinder.style.transition = 'transform 0.5s cubic-bezier(0.23, 1, 0.32, 1)';
+        rotate(snapped);
+        startAuto();
+      }
+
+      viewport.addEventListener('mousedown', onPointerDown);
+      window.addEventListener('mousemove', onPointerMove);
+      window.addEventListener('mouseup', onPointerUp);
+      viewport.addEventListener('touchstart', function(e) { onPointerDown(e.touches[0]); }, { passive: true });
+      window.addEventListener('touchmove', function(e) { onPointerMove(e); }, { passive: true });
+      window.addEventListener('touchend', onPointerUp);
+
+      // Init
+      rotate(0);
+      startAuto();
+
+      // Pause on hover
+      viewport.addEventListener('mouseenter', stopAuto);
+      viewport.addEventListener('mouseleave', function() {
+        if (!isDragging) startAuto();
+      });
+    })();
+
+    // ========================================
+    // YouTube click-to-play
+    // ========================================
+    document.querySelectorAll('.case-video-card[data-video]').forEach(function(card) {
+      card.addEventListener('click', function() {
+        var id = this.getAttribute('data-video');
+        var wrap = this.querySelector('.video-wrap');
+        wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0" title="Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+        this.style.cursor = 'default';
+      });
+    });
+
+    // ========================================
+    // Process cards sequential glow loop
+    // ========================================
+    (function() {
+      var cards = document.querySelectorAll('.process-card');
+      if (!cards.length) return;
+
+      var current = 0;
+      var interval = null;
+      var inView = false;
+
+      function step() {
+        cards.forEach(function(c) { c.classList.remove('glow'); });
+        cards[current].classList.add('glow');
+        current = (current + 1) % cards.length;
+      }
+
+      function start() {
+        if (interval) return;
+        current = 0;
+        step();
+        interval = setInterval(step, 2000);
+      }
+
+      function stop() {
+        clearInterval(interval);
+        interval = null;
+        cards.forEach(function(c) { c.classList.remove('glow'); });
+      }
+
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting && !inView) {
+            inView = true;
+            start();
+          } else if (!entry.isIntersecting && inView) {
+            inView = false;
+            stop();
+          }
+        });
+      }, { threshold: 0.3 });
+
+      observer.observe(document.querySelector('.process-section'));
+    })();
+
+    // ========================================
+    // Circular Testimonials Carousel
+    // ========================================
+    (function() {
+      var testimonials = [
+        {
+          name: 'Rob Miller',
+          role: 'Founder',
+          quote: 'You took my idea and ran with it. Your process, your communication, your structure made all the difference. The product we got back was exactly what we needed.',
+          result: '40% reduced project timeline'
+        },
+        {
+          name: 'Camilo Parra',
+          role: 'CEO',
+          quote: 'From first call to working product in 18 days. I had been quoted 6 months by traditional agencies. The speed was unreal without sacrificing quality.',
+          result: 'MVP launched in 18 days'
+        },
+        {
+          name: 'Jordan Katon',
+          role: 'Director',
+          quote: 'We replaced three manual processes with one AI system. My team went from drowning in data entry to actually analyzing and making decisions.',
+          result: '$180K annual savings'
+        },
+        {
+          name: 'Nick Stonestreet',
+          role: 'President',
+          quote: 'The AI agent handles 80% of our client inquiries now. Our support team focuses on complex cases where they actually add value. Everyone is happier.',
+          result: '80% automated response rate'
+        },
+        {
+          name: 'Byron Hughey',
+          role: 'Director',
+          quote: 'Best agency decision we ever made. They did not just build what we asked for — they challenged our assumptions and delivered something better.',
+          result: '3x support capacity'
+        },
+        {
+          name: 'Matt Heffe',
+          role: 'Client',
+          quote: 'The team understood what we needed before we could fully articulate it. They brought ideas to the table that we never would have thought of on our own.',
+          result: 'Launched ahead of schedule'
+        }
+      ];
+
+      var current = 0;
+      var slides = document.querySelectorAll('.testimonial-slide');
+      var quoteEl = document.getElementById('testimonial-quote');
+      var authorEl = document.getElementById('testimonial-author');
+      var roleEl = document.getElementById('testimonial-role');
+      var resultEl = document.getElementById('testimonial-result');
+      var dotsContainer = document.getElementById('testimonial-dots');
+      var prevBtn = document.getElementById('testimonial-prev');
+      var nextBtn = document.getElementById('testimonial-next');
+      var autoTimer;
+
+      // Create dots
+      testimonials.forEach(function(_, i) {
+        var dot = document.createElement('button');
+        dot.className = 'testimonial-dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Go to testimonial ' + (i + 1));
+        dot.addEventListener('click', function() { goTo(i); });
+        dotsContainer.appendChild(dot);
+      });
+
+      function positionSlides() {
+        var total = testimonials.length;
+        slides.forEach(function(slide, i) {
+          slide.className = 'testimonial-slide';
+          var offset = (i - current + total) % total;
+          if (offset === 0) slide.classList.add('active');
+          else if (offset === 1) slide.classList.add('next');
+          else if (offset === total - 1) slide.classList.add('prev');
+          else if (offset === 2) slide.classList.add('far-next');
+          else slide.classList.add('far-prev');
+        });
+      }
+
+      function animateQuote(text) {
+        quoteEl.innerHTML = '';
+        var words = text.split(' ');
+        words.forEach(function(word, i) {
+          var span = document.createElement('span');
+          span.className = 'word';
+          span.textContent = word;
+          quoteEl.appendChild(span);
+          setTimeout(function() {
+            span.classList.add('visible');
+          }, 40 * i);
+        });
+      }
+
+      function updateContent() {
+        var t = testimonials[current];
+        animateQuote('"' + t.quote + '"');
+        authorEl.textContent = t.name;
+        roleEl.textContent = t.role;
+        resultEl.textContent = t.result;
+
+        var dots = dotsContainer.querySelectorAll('.testimonial-dot');
+        dots.forEach(function(d, i) {
+          d.classList.toggle('active', i === current);
+        });
+      }
+
+      function goTo(index) {
+        current = index;
+        positionSlides();
+        updateContent();
+        resetAutoplay();
+      }
+
+      function next() { goTo((current + 1) % testimonials.length); }
+      function prev() { goTo((current - 1 + testimonials.length) % testimonials.length); }
+
+      prevBtn.addEventListener('click', prev);
+      nextBtn.addEventListener('click', next);
+
+      function resetAutoplay() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(next, 5000);
+      }
+
+      // Init
+      positionSlides();
+      updateContent();
+      resetAutoplay();
+    })();
+  </script>
+
+</body>
+</html>
