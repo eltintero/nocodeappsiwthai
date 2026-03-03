@@ -10,7 +10,7 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(200).end();
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
-  const { firstName, lastName, email, phone, message, budget, source, honeypot } = req.body;
+  const { firstName, lastName, email, phone, message, budget, source, honeypot, turnstileToken } = req.body;
 
   // Spam check — honeypot field should be empty
   if (honeypot) return res.status(200).json({ ok: true });
@@ -18,6 +18,28 @@ export default async function handler(req, res) {
   // Basic validation
   if (!firstName || !lastName || !email || !phone || !message || !budget || !source) {
     return res.status(400).json({ error: 'All fields are required' });
+  }
+
+  // ── Verify Cloudflare Turnstile token ──
+  const TURNSTILE_SECRET = process.env.TURNSTILE_SECRET_KEY;
+  if (TURNSTILE_SECRET) {
+    try {
+      const verifyRes = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          secret: TURNSTILE_SECRET,
+          response: turnstileToken || '',
+        }),
+      });
+      const verifyData = await verifyRes.json();
+      if (!verifyData.success) {
+        console.error('Turnstile verification failed:', verifyData);
+        return res.status(403).json({ error: 'Bot detected' });
+      }
+    } catch (e) {
+      console.error('Turnstile verification error:', e);
+    }
   }
 
   const RESEND_API_KEY = process.env.RESEND_API_KEY;

@@ -13,6 +13,9 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nocodeappsiwthai.com/contact">
 
+  <!-- Cloudflare Turnstile -->
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -554,6 +557,9 @@
             <div class="field-error" id="err-source">Please select how you found us</div>
           </div>
 
+          <!-- Cloudflare Turnstile (invisible) -->
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAClwzu9mcs01x2oE" data-size="invisible" data-callback="onTurnstileSuccess"></div>
+
           <div class="form-actions">
             <button type="button" class="btn btn-back" id="btn-back">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7l-7 7 7 7"/></svg>
@@ -581,6 +587,9 @@
   </div>
 
   <script>
+    let turnstileToken = '';
+    function onTurnstileSuccess(token) { turnstileToken = token; }
+
     const form = document.getElementById('contact-form');
     const step1 = document.getElementById('step-1');
     const step2 = document.getElementById('step-2');
@@ -729,6 +738,9 @@
       btnSubmit.disabled = true;
 
       try {
+        // Get Turnstile token from the widget
+        const cfToken = turnstileToken || document.querySelector('[name="cf-turnstile-response"]')?.value || '';
+
         const payload = {
           firstName: fields.firstName.value.trim(),
           lastName: fields.lastName.value.trim(),
@@ -738,6 +750,7 @@
           budget: fields.budget.value,
           source: fields.source.value,
           honeypot: form.querySelector('[name="honeypot"]').value,
+          turnstileToken: cfToken,
         };
 
         await fetch('/api/contact', {
