@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start a Project | AI Development Agency | LowCode Agency</title>
+  <meta name="description" content="Tell us about your project. We'll get back to you within 24 hours with a plan to build it faster with AI.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nocodeappsiwthai.com/contact">
+
+  <meta property="og:title" content="Start a Project | AI Development Agency">
+  <meta property="og:description" content="Tell us about your project. We'll get back to you within 24 hours.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nocodeappsiwthai.com/contact">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-primary: #08080c;
+      --bg-secondary: #0f0f15;
+      --bg-card: #14141c;
+      --bg-card-hover: #1a1a24;
+      --border-color: rgba(255, 255, 255, 0.06);
+      --border-hover: rgba(255, 255, 255, 0.12);
+      --purple: #705CF6;
+      --purple-dark: #5a48d6;
+      --purple-light: #C5BDFA;
+      --purple-glow: rgba(112, 92, 246, 0.15);
+      --lime: #C5EF48;
+      --lime-glow: rgba(197, 239, 72, 0.1);
+      --text-primary: #f5f5f7;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --font-display: 'Space Grotesk', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --transition: all 0.25s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    body { font-family: var(--font-body); font-size: 16px; line-height: 1.6; color: var(--text-primary); background: var(--bg-primary); min-height: 100vh; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 700; line-height: 1.1; color: var(--text-primary); letter-spacing: -0.02em; }
+
+    .text-gradient {
+      background: linear-gradient(135deg, var(--purple) 0%, var(--purple-light) 50%, var(--lime) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    /* ── Nav ── */
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 16px 0; background: rgba(8, 8, 12, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border-color); }
+    .nav .container { display: flex; justify-content: space-between; align-items: center; }
+    .nav-brand { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: var(--text-primary); display: flex; align-items: center; gap: 6px; }
+    .nav-brand .slash { color: var(--purple); }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── Page Layout ── */
+    .page-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+      padding-top: 72px;
+    }
+
+    /* ── Left Panel — info ── */
+    .info-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .info-panel::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 30% 50%, var(--purple-glow) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .info-panel h1 {
+      font-size: clamp(2.5rem, 4vw, 3.5rem);
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .info-panel .subtitle {
+      font-size: 1.125rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      max-width: 480px;
+      margin-bottom: 48px;
+      position: relative;
+    }
+
+    .info-stats {
+      display: flex;
+      gap: 40px;
+      margin-bottom: 48px;
+      position: relative;
+    }
+    .info-stat-number {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--lime);
+    }
+    .info-stat-label {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .trust-badges {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      position: relative;
+    }
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+    .trust-badge svg {
+      width: 18px;
+      height: 18px;
+      color: var(--lime);
+      flex-shrink: 0;
+    }
+
+    /* ── Right Panel — form ── */
+    .form-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 64px;
+      background: var(--bg-secondary);
+      border-left: 1px solid var(--border-color);
+      position: relative;
+    }
+
+    /* ── Step Indicator ── */
+    .step-indicator {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .step-dot {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid var(--border-hover);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+    .step-dot.active {
+      border-color: var(--purple);
+      background: var(--purple);
+      color: #fff;
+    }
+    .step-dot.completed {
+      border-color: var(--lime);
+      background: var(--lime);
+      color: var(--bg-primary);
+    }
+    .step-line {
+      flex: 1;
+      height: 2px;
+      background: var(--border-hover);
+      transition: var(--transition);
+    }
+    .step-line.active {
+      background: linear-gradient(90deg, var(--lime), var(--purple));
+    }
+
+    /* ── Form Styles ── */
+    .form-step {
+      display: none;
+      animation: fadeSlideIn 0.35s ease;
+    }
+    .form-step.active {
+      display: block;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateX(16px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .form-step h2 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+    .form-step .step-desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 32px;
+    }
+
+    .form-group {
+      margin-bottom: 24px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .form-label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .form-input, .form-textarea, .form-select {
+      width: 100%;
+      padding: 14px 16px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--text-primary);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hover);
+      border-radius: var(--radius-md);
+      outline: none;
+      transition: var(--transition);
+    }
+    .form-input::placeholder, .form-textarea::placeholder {
+      color: var(--text-muted);
+    }
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+      border-color: var(--purple);
+      box-shadow: 0 0 0 3px var(--purple-glow);
+    }
+    .form-input.error, .form-textarea.error, .form-select.error {
+      border-color: #ef4444;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+    }
+    .form-textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+    .form-select {
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2371717a' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+    }
+    .form-select option {
+      background: var(--bg-card);
+      color: var(--text-primary);
+    }
+
+    .field-error {
+      font-size: 0.8rem;
+      color: #ef4444;
+      margin-top: 6px;
+      display: none;
+    }
+    .field-error.visible {
+      display: block;
+    }
+
+    /* ── Budget Input ── */
+    .budget-wrapper {
+      position: relative;
+    }
+    .budget-prefix {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-mono);
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .budget-wrapper .form-input {
+      padding-left: 56px;
+      font-family: var(--font-mono);
+    }
+
+    /* ── Budget Reaction ── */
+    .budget-reaction {
+      font-size: 0.8rem;
+      margin-top: 6px;
+      display: none;
+      font-weight: 500;
+    }
+    .budget-reaction.visible {
+      display: block;
+    }
+    .budget-reaction.low { color: #ef4444; }
+    .budget-reaction.mid { color: var(--lime); }
+    .budget-reaction.high { color: var(--lime); }
+
+    /* ── Buttons ── */
+    .form-actions {
+      display: flex;
+      gap: 12px;
+      margin-top: 32px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px 32px;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: var(--radius-md);
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--purple);
+      color: #fff;
+      flex: 1;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--purple-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(112, 92, 246, 0.3);
+    }
+    .btn-primary:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .btn-back {
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-hover);
+      padding: 16px 24px;
+    }
+    .btn-back:hover {
+      border-color: var(--purple);
+      color: var(--text-primary);
+    }
+
+    .btn-primary .spinner {
+      width: 18px;
+      height: 18px;
+      border: 2px solid rgba(255,255,255,0.3);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite;
+      display: none;
+    }
+    .btn-primary.loading .spinner { display: block; }
+    .btn-primary.loading .btn-text { display: none; }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* ── Success State ── */
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 40px 0;
+      animation: fadeSlideIn 0.5s ease;
+    }
+    .form-success.active { display: block; }
+    .form-success .success-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: var(--lime);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+    }
+    .form-success .success-icon svg {
+      width: 36px;
+      height: 36px;
+      color: var(--bg-primary);
+    }
+    .form-success h2 {
+      font-size: 1.75rem;
+      margin-bottom: 12px;
+    }
+    .form-success p {
+      color: var(--text-secondary);
+      max-width: 380px;
+      margin: 0 auto 32px;
+    }
+    .form-success .btn {
+      display: inline-flex;
+    }
+
+    /* ── Honeypot ── */
+    .hp-field { position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; }
+
+    /* ── Responsive ── */
+    @media (max-width: 868px) {
+      .page-wrapper {
+        grid-template-columns: 1fr;
+      }
+      .info-panel {
+        padding: 48px 24px;
+        text-align: center;
+      }
+      .info-panel .subtitle {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .info-stats {
+        justify-content: center;
+      }
+      .trust-badges {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .form-panel {
+        border-left: none;
+        border-top: 1px solid var(--border-color);
+        padding: 48px 24px;
+      }
+    }
+    @media (max-width: 600px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      .info-stats {
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="container">
+      <a href="/" class="nav-brand">LOW<span class="slash">/</span>CODE</a>
+      <a href="/" style="font-size: 0.875rem; color: var(--text-muted); transition: color 0.2s;" onmouseover="this.style.color='var(--text-primary)'" onmouseout="this.style.color='var(--text-muted)'">&larr; Back to home</a>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!-- Left Panel — Info -->
+    <div class="info-panel">
+      <h1>Let's build <span class="text-gradient">something great</span></h1>
+      <p class="subtitle">Tell us about your project. We respond within 24 hours with a clear plan, timeline, and price — no fluff, no runaround.</p>
+
+      <div class="info-stats">
+        <div>
+          <div class="info-stat-number">350+</div>
+          <div class="info-stat-label">Projects delivered</div>
+        </div>
+        <div>
+          <div class="info-stat-number">90%</div>
+          <div class="info-stat-label">Faster than traditional dev</div>
+        </div>
+        <div>
+          <div class="info-stat-number">24h</div>
+          <div class="info-stat-label">Response time</div>
+        </div>
+      </div>
+
+      <div class="trust-badges">
+        <div class="trust-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          No NDA required
+        </div>
+        <div class="trust-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Free consultation
+        </div>
+        <div class="trust-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Fast turnaround
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Panel — Form -->
+    <div class="form-panel">
+
+      <!-- Step Indicator -->
+      <div class="step-indicator">
+        <div class="step-dot active" id="dot-1">1</div>
+        <div class="step-line" id="line-1"></div>
+        <div class="step-dot" id="dot-2">2</div>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <!-- Honeypot -->
+        <input type="text" name="honeypot" class="hp-field" tabindex="-1" autocomplete="off">
+
+        <!-- Step 1: Contact Info -->
+        <div class="form-step active" id="step-1">
+          <h2>Your details</h2>
+          <p class="step-desc">We'll use this to get back to you.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="firstName">First name</label>
+              <input type="text" id="firstName" name="firstName" class="form-input" placeholder="Jane" required autocomplete="given-name">
+              <div class="field-error" id="err-firstName">Please enter your first name</div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lastName">Last name</label>
+              <input type="text" id="lastName" name="lastName" class="form-input" placeholder="Smith" required autocomplete="family-name">
+              <div class="field-error" id="err-lastName">Please enter your last name</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email address</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="jane@company.com" required autocomplete="email">
+            <div class="field-error" id="err-email">Please enter a valid email address</div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+1 (555) 123-4567" required autocomplete="tel">
+            <div class="field-error" id="err-phone">Please enter your phone number</div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary" id="btn-next" disabled>
+              <span class="btn-text">Next</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Project Info -->
+        <div class="form-step" id="step-2">
+          <h2>Your project</h2>
+          <p class="step-desc">Give us the quick version — we'll dig deeper on a call.</p>
+
+          <div class="form-group">
+            <label class="form-label" for="message">What's on your mind?</label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="Describe your project, the problem you're solving, or the app you want to build..." required></textarea>
+            <div class="field-error" id="err-message">Please describe your project (at least 10 characters)</div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="budget">Maximum budget</label>
+            <div class="budget-wrapper">
+              <span class="budget-prefix">USD $</span>
+              <input type="text" id="budget" name="budget" class="form-input" placeholder="25,000" required inputmode="numeric">
+            </div>
+            <div class="field-error" id="err-budget">Please enter your budget</div>
+            <div class="budget-reaction" id="budget-reaction"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="source">Where did you find us?</label>
+            <select id="source" name="source" class="form-select" required>
+              <option value="" disabled selected>Select one...</option>
+              <option value="Google">Google</option>
+              <option value="ChatGPT / Perplexity">ChatGPT / Perplexity</option>
+              <option value="Listed as partner">Listed as partner</option>
+              <option value="Referral">Referral</option>
+              <option value="Social Media">Social Media</option>
+              <option value="Clutch">Clutch</option>
+              <option value="YouTube">YouTube</option>
+              <option value="Other">Other</option>
+            </select>
+            <div class="field-error" id="err-source">Please select how you found us</div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-back" id="btn-back">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7l-7 7 7 7"/></svg>
+              Back
+            </button>
+            <button type="submit" class="btn btn-primary" id="btn-submit" disabled>
+              <span class="btn-text">Submit</span>
+              <div class="spinner"></div>
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Success State -->
+      <div class="form-success" id="form-success">
+        <div class="success-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2>We got your message</h2>
+        <p>We'll review your project and get back to you within 24 hours with next steps.</p>
+        <a href="/" class="btn btn-primary">Back to home</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    const step1 = document.getElementById('step-1');
+    const step2 = document.getElementById('step-2');
+    const btnNext = document.getElementById('btn-next');
+    const btnBack = document.getElementById('btn-back');
+    const btnSubmit = document.getElementById('btn-submit');
+    const successEl = document.getElementById('form-success');
+    const stepIndicator = document.querySelector('.step-indicator');
+
+    // ── Field references ──
+    const fields = {
+      firstName: document.getElementById('firstName'),
+      lastName: document.getElementById('lastName'),
+      email: document.getElementById('email'),
+      phone: document.getElementById('phone'),
+      message: document.getElementById('message'),
+      budget: document.getElementById('budget'),
+      source: document.getElementById('source'),
+    };
+
+    // ── Validation helpers ──
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const throwawayDomains = ['mailinator.com', 'guerrillamail.com', 'tempmail.com', 'throwaway.email', 'yopmail.com', 'sharklasers.com', 'guerrillamailblock.com', 'grr.la', 'dispostable.com'];
+
+    function isValidEmail(val) {
+      if (!emailRegex.test(val)) return false;
+      const domain = val.split('@')[1]?.toLowerCase();
+      return !throwawayDomains.includes(domain);
+    }
+
+    function showError(fieldId) {
+      const el = document.getElementById('err-' + fieldId);
+      const input = fields[fieldId];
+      if (el) el.classList.add('visible');
+      if (input) input.classList.add('error');
+    }
+    function hideError(fieldId) {
+      const el = document.getElementById('err-' + fieldId);
+      const input = fields[fieldId];
+      if (el) el.classList.remove('visible');
+      if (input) input.classList.remove('error');
+    }
+
+    // ── Step 1 validation ──
+    function validateStep1() {
+      const ok =
+        fields.firstName.value.trim().length > 0 &&
+        fields.lastName.value.trim().length > 0 &&
+        isValidEmail(fields.email.value.trim()) &&
+        fields.phone.value.trim().length >= 5;
+      btnNext.disabled = !ok;
+      return ok;
+    }
+
+    // ── Step 2 validation ──
+    function validateStep2() {
+      const budgetRaw = fields.budget.value.replace(/[^0-9]/g, '');
+      const ok =
+        fields.message.value.trim().length >= 10 &&
+        budgetRaw.length > 0 && parseInt(budgetRaw) > 0 &&
+        fields.source.value !== '';
+      btnSubmit.disabled = !ok;
+      return ok;
+    }
+
+    // ── Live validation on input ──
+    ['firstName', 'lastName', 'email', 'phone'].forEach(id => {
+      fields[id].addEventListener('input', () => {
+        hideError(id);
+        validateStep1();
+      });
+      fields[id].addEventListener('blur', () => {
+        const val = fields[id].value.trim();
+        if (id === 'email' && val && !isValidEmail(val)) showError(id);
+        else if (id === 'phone' && val && val.length < 5) showError(id);
+        else if (!val) showError(id);
+      });
+    });
+
+    ['message', 'source'].forEach(id => {
+      fields[id].addEventListener('input', () => {
+        hideError(id);
+        validateStep2();
+      });
+    });
+
+    // ── Budget formatting ──
+    fields.budget.addEventListener('input', (e) => {
+      let raw = e.target.value.replace(/[^0-9]/g, '');
+      if (raw) {
+        e.target.value = parseInt(raw).toLocaleString('en-US');
+      } else {
+        e.target.value = '';
+      }
+      hideError('budget');
+      validateStep2();
+
+      // Budget reaction
+      const reaction = document.getElementById('budget-reaction');
+      const num = parseInt(raw) || 0;
+      if (num > 0 && num < 5000) {
+        reaction.textContent = `Only $${num.toLocaleString('en-US')}? Be serious.`;
+        reaction.className = 'budget-reaction visible low';
+      } else if (num >= 5000 && num < 15000) {
+        reaction.textContent = 'Good starting point.';
+        reaction.className = 'budget-reaction visible mid';
+      } else if (num >= 15000) {
+        reaction.textContent = "Let's talk.";
+        reaction.className = 'budget-reaction visible high';
+      } else {
+        reaction.className = 'budget-reaction';
+      }
+    });
+
+    // ── Step navigation ──
+    function goToStep(step) {
+      const dot1 = document.getElementById('dot-1');
+      const dot2 = document.getElementById('dot-2');
+      const line = document.getElementById('line-1');
+
+      if (step === 2) {
+        step1.classList.remove('active');
+        step2.classList.add('active');
+        dot1.classList.remove('active');
+        dot1.classList.add('completed');
+        dot1.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>';
+        dot2.classList.add('active');
+        line.classList.add('active');
+      } else {
+        step2.classList.remove('active');
+        step1.classList.add('active');
+        dot1.classList.add('active');
+        dot1.classList.remove('completed');
+        dot1.textContent = '1';
+        dot2.classList.remove('active');
+        line.classList.remove('active');
+      }
+    }
+
+    btnNext.addEventListener('click', () => {
+      // Validate before proceeding
+      let valid = true;
+      if (!fields.firstName.value.trim()) { showError('firstName'); valid = false; }
+      if (!fields.lastName.value.trim()) { showError('lastName'); valid = false; }
+      if (!isValidEmail(fields.email.value.trim())) { showError('email'); valid = false; }
+      if (fields.phone.value.trim().length < 5) { showError('phone'); valid = false; }
+      if (!valid) return;
+      goToStep(2);
+    });
+
+    btnBack.addEventListener('click', () => goToStep(1));
+
+    // ── Submit ──
+    const loadStart = Date.now();
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Minimum time check (anti-bot)
+      if (Date.now() - loadStart < 1500) return;
+
+      // Validate step 2
+      let valid = true;
+      if (fields.message.value.trim().length < 10) { showError('message'); valid = false; }
+      const budgetRaw = fields.budget.value.replace(/[^0-9]/g, '');
+      if (!budgetRaw || parseInt(budgetRaw) <= 0) { showError('budget'); valid = false; }
+      if (!fields.source.value) { showError('source'); valid = false; }
+      if (!valid) return;
+
+      // Show loading
+      btnSubmit.classList.add('loading');
+      btnSubmit.disabled = true;
+
+      try {
+        const payload = {
+          firstName: fields.firstName.value.trim(),
+          lastName: fields.lastName.value.trim(),
+          email: fields.email.value.trim(),
+          phone: fields.phone.value.trim(),
+          message: fields.message.value.trim(),
+          budget: budgetRaw,
+          source: fields.source.value,
+          honeypot: form.querySelector('[name="honeypot"]').value,
+        };
+
+        await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+
+        // Show success regardless (don't leak server errors to user)
+        form.style.display = 'none';
+        stepIndicator.style.display = 'none';
+        successEl.classList.add('active');
+      } catch (err) {
+        // Show success anyway — we don't want to block the user
+        form.style.display = 'none';
+        stepIndicator.style.display = 'none';
+        successEl.classList.add('active');
+      }
+    });
+
+    // ── Keyboard: Enter to advance ──
+    step1.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !btnNext.disabled) {
+        e.preventDefault();
+        btnNext.click();
+      }
+    });
+  </script>
+
+</body>
+</html>
